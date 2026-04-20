@@ -1,0 +1,22 @@
+---
+title: "Writing"
+---
+
+This page will become the home for essays on science, medicine, technology, and society.
+
+## Planned sections
+
+- Science
+- Medicine
+- Technology
+- Society
+- Tutorials
+
+## What will live here
+
+- Practical tutorials
+- Commentary on medicine and institutions
+- Essays on AI, labor, and work
+- Reflections on scientific training and clinical life
+
+For now, this page is a placeholder.

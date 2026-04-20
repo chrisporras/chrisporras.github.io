@@ -1,0 +1,35 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Christian A. Porras, Ph.D."
+  site-url: "https://christianporras.com"
+  description: "Academic website for Christian Porras: physician-scientist in training, researcher, educator."
+  navbar:
+    background: light
+    left:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: About
+      - href: cv.qmd
+        text: CV
+      - href: links.qmd
+        text: Links
+      - href: writing.qmd
+        text: Writing
+    right:
+      - icon: github
+        href: https://github.com/chrisporras
+      - icon: envelope
+        href: mailto:christian.porras@icahn.mssm.edu
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+
+execute:
+  freeze: auto

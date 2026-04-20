@@ -1,0 +1,24 @@
+---
+title: "Links"
+---
+
+## Academic profiles
+
+- [ORCID](https://orcid.org/0000-0002-2621-6753)
+- Google Scholar: `https://scholar.google.com/citations?user=cporras`
+- PubMed author page: `https://pubmed.ncbi.nlm.nih.gov/?term=Christian+Porras`
+
+## Professional links
+
+- GitHub: `https://github.com/chrisporras`
+- LinkedIn: `https://www.linkedin.com/in/cporras`
+- Institutional profile: `add here`
+
+## Writing and public work
+
+- Writing archive: `add here later`
+- Blog or essays: `add here later`
+
+## Contact
+
+christian.porras@icahn.mssm.edu
