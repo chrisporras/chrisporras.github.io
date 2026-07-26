@@ -5,6 +5,7 @@ project:
     - "*.qmd"
     - "posts/"
     - "!NOTES.md"
+    - "!cv-full.qmd"
 
 website:
   title: "Christian A. Porras, Ph.D."
