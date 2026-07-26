@@ -4,21 +4,91 @@
     "href": "writing.html",
     "title": "Writing",
     "section": "",
-    "text": "This page will become the home for essays on science, medicine, technology, and society."
+    "text": "No matching items"
   },
   {
-    "objectID": "writing.html#planned-sections",
-    "href": "writing.html#planned-sections",
-    "title": "Writing",
-    "section": "Planned sections",
-    "text": "Planned sections\n\nScience\nMedicine\nTechnology\nSociety\nTutorials"
+    "objectID": "links.html",
+    "href": "links.html",
+    "title": "Links",
+    "section": "",
+    "text": "ORCID\nGoogle Scholar\nPubMed author page"
   },
   {
-    "objectID": "writing.html#what-will-live-here",
-    "href": "writing.html#what-will-live-here",
-    "title": "Writing",
-    "section": "What will live here",
-    "text": "What will live here\n\nPractical tutorials\nCommentary on medicine and institutions\nEssays on AI, labor, and work\nReflections on scientific training and clinical life\n\nFor now, this page is a placeholder."
+    "objectID": "links.html#academic-profiles",
+    "href": "links.html#academic-profiles",
+    "title": "Links",
+    "section": "",
+    "text": "ORCID\nGoogle Scholar\nPubMed author page"
+  },
+  {
+    "objectID": "links.html#professional-links",
+    "href": "links.html#professional-links",
+    "title": "Links",
+    "section": "Professional links",
+    "text": "Professional links\n\nGitHub\nLinkedIn"
+  },
+  {
+    "objectID": "links.html#writing",
+    "href": "links.html#writing",
+    "title": "Links",
+    "section": "Writing",
+    "text": "Writing\n\nEssays and articles"
+  },
+  {
+    "objectID": "links.html#contact",
+    "href": "links.html#contact",
+    "title": "Links",
+    "section": "Contact",
+    "text": "Contact\nchristian.porras@icahn.mssm.edu"
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "CV",
+    "section": "",
+    "text": "Christian A. Porras, Ph.D. Icahn School of Medicine at Mount Sinai, Center for Disease Neurogenomics christian.porras@icahn.mssm.edu · ORCID · Download full CV (PDF)"
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "CV",
+    "section": "Education",
+    "text": "Education\n\nM.D./Ph.D., Icahn School of Medicine at Mount Sinai — Ph.D. defended September 2025 (advisors: Panos Roussos, MD, PhD; Donghoon Lee, PhD)\nB.A., Biological Sciences, The University of Chicago — Quantitative Biology specialization, with honors (advisor: John Novembre, PhD)"
+  },
+  {
+    "objectID": "cv.html#current-roles",
+    "href": "cv.html#current-roles",
+    "title": "CV",
+    "section": "Current roles",
+    "text": "Current roles\n\nCo-Principal Investigator, EHHOP CHARTS, East Harlem Health Outreach Partnership (2025–present)\nGraduate Researcher, Icahn School of Medicine at Mount Sinai (2020–present)\nPrimary Reviewer / Board Member, ISMMS Institutional Review Board (2022–present)"
+  },
+  {
+    "objectID": "cv.html#selected-publications",
+    "href": "cv.html#selected-publications",
+    "title": "CV",
+    "section": "Selected publications",
+    "text": "Selected publications\n\nSteiner MC, Rice DP, Biddanda A, Ianni-Ravn MK, Porras C, Novembre J. Study design and the sampling of deleterious rare variants in biobank-scale datasets. PNAS. 2025.\nChoi SW, García-González J, Ruan Y, Wu HM, Porras C, Johnson J, Hoggart CJ, O’Reilly PF. PRSet: Pathway-based polygenic risk score analyses and software. PLoS Genetics. 2023.\nPorras C, Lee D, Vicari JM, Spencer C, Pjanic M, Wang X, et al. Plasticity of human microglia and brain perivascular macrophages in aging and Alzheimer’s disease. medRxiv. 2023.\n\nFull publication list, presentations, teaching, leadership, and awards are in the full CV (PDF)."
+  },
+  {
+    "objectID": "cv.html#leadership-service",
+    "href": "cv.html#leadership-service",
+    "title": "CV",
+    "section": "Leadership & service",
+    "text": "Leadership & service\n\nChief Research Director, East Harlem Health Outreach Partnership\nTeaching Fellow, Harvard T.H. Chan School of Public Health\nFounder, Computational STEM Lab; President and Founder, UChicago SACNAS"
+  },
+  {
+    "objectID": "cv.html#selected-awards",
+    "href": "cv.html#selected-awards",
+    "title": "CV",
+    "section": "Selected awards",
+    "text": "Selected awards\n\nDean’s Team Science Award, ISMMS, 2025\nTrainee Research Excellence Award, ASHG, 2023"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "I am an MD/PhD candidate interested in the molecular and cellular mechanisms underlying neuropsychiatric disease. My doctoral research integrates human genomic datasets, single-cell multi-omic sequencing, and computational modeling to identify mechanistic drivers of neuroimmune dysfunction in brain disorders.\nMy scientific training began in quantitative population genetics at the University of Chicago, where I developed spatial population genetic models and studied the distribution of deleterious rare alleles across geographic populations. I later expanded this work through pathway-based polygenic risk analyses and validation studies using biobank-scale datasets.\nDuring my PhD training at the Mount Sinai Center for Disease Neurogenomics, I shifted toward functional genomics in brain disease. I led projects using one of the largest single-cell transcriptomic cohorts of postmortem human prefrontal cortex to characterize microglial heterogeneity in aging and Alzheimer’s disease. That work helped define disease-associated myeloid subtypes and neuroimmune cell-cell interaction patterns relevant to disease progression.\nAlongside research, I have maintained sustained commitments to teaching, mentorship, ethics, and community-oriented clinical work. I have served in research leadership roles, taught across multiple settings, and supported trainee development through nonprofit and academic educational initiatives.\nBroadly, I am interested in how science, medicine, technology, and institutions shape human life."
   },
   {
     "objectID": "index.html",
@@ -39,139 +109,6 @@
     "href": "index.html#research-themes",
     "title": "Christian A. Porras, Ph.D.",
     "section": "Research themes",
-    "text": "Research themes\nMy research program focuses on three connected themes:\n\nGenetic architecture and disease risk\nUnderstanding how human genetic variation contributes to psychiatric and neurodegenerative disease.\nCellular states and disease mechanisms\nUsing single-cell data to study microglia, macrophages, and cell-cell interaction networks in the human brain.\nTranslation and clinical relevance\nConnecting molecular findings to clinically meaningful mechanisms and potential therapeutic targets."
-  },
-  {
-    "objectID": "index.html#what-this-site-is-for",
-    "href": "index.html#what-this-site-is-for",
-    "title": "Christian A. Porras, Ph.D.",
-    "section": "What this site is for",
-    "text": "What this site is for\nThis site will serve as:\n\na professional academic homepage,\na readable web CV,\na place to link publications and profiles,\nand, later, a home for essays and writing on science, medicine, technology, and society."
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "I am an MD/PhD candidate interested in the molecular and cellular mechanisms underlying neuropsychiatric disease. My doctoral research integrates human genomic datasets, single-cell multi-omic sequencing, and computational modeling to identify mechanistic drivers of neuroimmune dysfunction in brain disorders.\nMy scientific training began in quantitative population genetics at the University of Chicago, where I developed spatial population genetic models and studied the distribution of deleterious rare alleles across geographic populations. I later expanded this work through pathway-based polygenic risk analyses and validation studies using biobank-scale datasets.\nDuring my PhD training at the Mount Sinai Center for Disease Neurogenomics, I shifted toward functional genomics in brain disease. I led projects using one of the largest single-cell transcriptomic cohorts of postmortem human prefrontal cortex to characterize microglial heterogeneity in aging and Alzheimer’s disease. That work helped define disease-associated myeloid subtypes and neuroimmune cell-cell interaction patterns relevant to disease progression.\nAlongside research, I have maintained sustained commitments to teaching, mentorship, ethics, and community-oriented clinical work. I have served in research leadership roles, taught across multiple settings, and supported trainee development through nonprofit and academic educational initiatives.\nBroadly, I am interested in how science, medicine, technology, and institutions shape human life. In addition to academic writing, I hope to use this site to share practical tutorials and essays on topics such as computational tools, medical systems, and the social organization of expertise."
-  },
-  {
-    "objectID": "cv.html",
-    "href": "cv.html",
-    "title": "CV",
-    "section": "",
-    "text": "Christian A. Porras, Ph.D.\nIcahn School of Medicine at Mount Sinai\nCenter for Disease Neurogenomics\nNew York, NY\nchristian.porras@icahn.mssm.edu\nORCID"
-  },
-  {
-    "objectID": "cv.html#contact",
-    "href": "cv.html#contact",
-    "title": "CV",
-    "section": "",
-    "text": "Christian A. Porras, Ph.D.\nIcahn School of Medicine at Mount Sinai\nCenter for Disease Neurogenomics\nNew York, NY\nchristian.porras@icahn.mssm.edu\nORCID"
-  },
-  {
-    "objectID": "cv.html#education",
-    "href": "cv.html#education",
-    "title": "CV",
-    "section": "Education",
-    "text": "Education\nIcahn School of Medicine at Mount Sinai\nM.D./Ph.D. training\nDissertation advisors: Panos Roussos, MD, PhD; Donghoon Lee, PhD\nPh.D. defended September 2025\nThe University of Chicago\nB.A., Biological Sciences\nSpecialization in Quantitative Biology, with honors\nHonors thesis advisor: John Novembre, PhD"
-  },
-  {
-    "objectID": "cv.html#academic-positions",
-    "href": "cv.html#academic-positions",
-    "title": "CV",
-    "section": "Academic positions",
-    "text": "Academic positions\n\nCo-Principal Investigator, EHHOP CHARTS, East Harlem Health Outreach Partnership, 2025–present\nChief Research Director, East Harlem Health Outreach Partnership, 2025–2026\nTeaching Fellow, Harvard T.H. Chan School of Public Health, 2024, 2025\nGraduate Researcher, Icahn School of Medicine at Mount Sinai, 2020–present\nTeaching Assistant, Icahn School of Medicine at Mount Sinai, 2021–present\nPrimary Reviewer / Board Member, ISMMS Institutional Review Board, 2022–present\nUndergraduate Research Assistant, University of Chicago, 2016–2020\nTeaching Assistant, University of Chicago, 2017–2020"
-  },
-  {
-    "objectID": "cv.html#research-summary",
-    "href": "cv.html#research-summary",
-    "title": "CV",
-    "section": "Research summary",
-    "text": "Research summary\nMy research focuses on neuropsychiatric disease biology, statistical genetics, single-cell transcriptomics, and neuroimmune mechanisms in human brain disease. I have worked on population genetics, pathway-based risk analysis, and single-cell functional genomics of aging and Alzheimer’s disease."
-  },
-  {
-    "objectID": "cv.html#publications",
-    "href": "cv.html#publications",
-    "title": "CV",
-    "section": "Publications",
-    "text": "Publications\n\nJournal articles\n\nBlanc J, Steiner MC, Blake LE, Gibbons E, Ianni-Ravn MK, Morgan R, Parkinson S, Porras C, Zhong E. Ten simple rules for success as a trainee-led outreach organization in computational biology education. PLOS Computational Biology. 2025.\nSteiner MC, Rice DP, Biddanda A, Ianni-Ravn MK, Porras C, Novembre J. Study design and the sampling of deleterious rare variants in biobank-scale datasets. PNAS. 2025.\nChoi SW, García-González J, Ruan Y, Wu HM, Porras C, Johnson J, Hoggart CJ, O’Reilly PF. PRSet: Pathway-based polygenic risk score analyses and software. PLoS Genetics. 2023.\nDullea JT, Vasan V, Devarajan A, Ali M, Nichols N, Chaluts D, Henson P, Porras C, Lopez C, Luna D, Liou L, Bederson J, Shrivastava RK. Utilization of palliative care services among patients with malignant brain tumors. Neurosurgery. 2023.\nVasan V, Dullea JT, Devarajan A, Vasa D, Ali M, Nichols N, Henson P, Porras C, Lopez C, Luna D, Liou L, Iloreta AM, Govindaraj S, Bederson J, Shrivastava RK. Predictors of prolonged length of stay after pituitary adenoma resection. American Journal of Rhinology and Allergy. 2023.\n\n\n\nPreprints\n\nPorras C, Lee D, Vicari JM, Spencer C, Pjanic M, Wang X, Kinrot S, Weiler P, Kosoy R, Bendl J, Prashant NM, Psychogyiou K, Malakates P, Hennigan E, Fortes JM, Zheng S, Therrien K, Mathur D, Kleopoulos SP, et al. Plasticity of human microglia and brain perivascular macrophages in aging and Alzheimer’s disease. medRxiv. 2023.\nClarence T, Masse N, Porras C, et al. A Transcriptomic Roadmap of Parkinson’s Disease Progression at Single Cell Resolution. medRxiv. 2025."
-  },
-  {
-    "objectID": "cv.html#selected-works-in-progress",
-    "href": "cv.html#selected-works-in-progress",
-    "title": "CV",
-    "section": "Selected works in progress",
-    "text": "Selected works in progress\n\nCell-cell interactome dysregulation in neuropsychiatric disease\nTelepsychiatry outcomes throughout the COVID-19 pandemic in a free clinic\nA transcriptomic roadmap of Parkinson’s disease progression at single-cell resolution"
-  },
-  {
-    "objectID": "cv.html#selected-presentations",
-    "href": "cv.html#selected-presentations",
-    "title": "CV",
-    "section": "Selected presentations",
-    "text": "Selected presentations\n\n“Deciphering human brain cellular crosstalk in the context of neuropsychiatric disease,” American Society of Human Genetics, 2023\n“Effective organizing for equitable science,” SACNAS National Conference, 2019\n“Spatial population genetic model for deleterious alleles,” Midstates Math and Science Symposium, 2018"
-  },
-  {
-    "objectID": "cv.html#teaching",
-    "href": "cv.html#teaching",
-    "title": "CV",
-    "section": "Teaching",
-    "text": "Teaching\n\nEthical and Regulatory Issues in Human Research, Harvard T.H. Chan School of Public Health\nClinical Research Education in Genome Science, ISMMS\nIntroduction to R, ISMMS\nStructures: Medical Anatomy, ISMMS\nIntro. to Bioinformatics, ISMMS\nIntro. to Quant. Modeling in Biology, University of Chicago"
-  },
-  {
-    "objectID": "cv.html#leadership",
-    "href": "cv.html#leadership",
-    "title": "CV",
-    "section": "Leadership",
-    "text": "Leadership\n\nChief Research Director, East Harlem Health Outreach Partnership\nDirector, Mental Health Clinic Research, East Harlem Health Outreach Partnership\nSenior Clinician, East Harlem Health Outreach Partnership\nCareer Mentor, Leadership Enterprise for a Diverse America\nCo-Leader, Medicina en Español\nFounder, Computational STEM Lab\nPresident and Founder, UChicago SACNAS"
-  },
-  {
-    "objectID": "cv.html#awards-and-fellowships",
-    "href": "cv.html#awards-and-fellowships",
-    "title": "CV",
-    "section": "Awards and fellowships",
-    "text": "Awards and fellowships\n\nACNP Near-Peer Mentorship Program, 2025–2027\nDean’s Team Science Award, ISMMS, 2025\nMount Sinai Health System STAR Recognition, 2025\nTrainee Research Excellence Award, ASHG, 2023\nRhodes Scholarship local finalist, University of Chicago, 2020\nHowell Murray Alumni Association Award, 2020\nStanek Prize for Undergraduate Excellence, 2020\nNational ABRCMS Conference Travel Award, 2019\nReviewers’ Choice Abstract, ASHG, 2019\nNational SACNAS Conference Travel Award, 2018"
-  },
-  {
-    "objectID": "cv.html#memberships",
-    "href": "cv.html#memberships",
-    "title": "CV",
-    "section": "Memberships",
-    "text": "Memberships\n\nAmerican Society of Human Genetics\nSociety for the Advancement of Chicanos/Hispanics and Native Americans in STEM"
-  },
-  {
-    "objectID": "links.html",
-    "href": "links.html",
-    "title": "Links",
-    "section": "",
-    "text": "ORCID\nGoogle Scholar: https://scholar.google.com/citations?user=cporras\nPubMed author page: https://pubmed.ncbi.nlm.nih.gov/?term=Christian+Porras"
-  },
-  {
-    "objectID": "links.html#academic-profiles",
-    "href": "links.html#academic-profiles",
-    "title": "Links",
-    "section": "",
-    "text": "ORCID\nGoogle Scholar: https://scholar.google.com/citations?user=cporras\nPubMed author page: https://pubmed.ncbi.nlm.nih.gov/?term=Christian+Porras"
-  },
-  {
-    "objectID": "links.html#professional-links",
-    "href": "links.html#professional-links",
-    "title": "Links",
-    "section": "Professional links",
-    "text": "Professional links\n\nGitHub: https://github.com/chrisporras\nLinkedIn: https://www.linkedin.com/in/cporras\nInstitutional profile: add here"
-  },
-  {
-    "objectID": "links.html#writing-and-public-work",
-    "href": "links.html#writing-and-public-work",
-    "title": "Links",
-    "section": "Writing and public work",
-    "text": "Writing and public work\n\nWriting archive: add here later\nBlog or essays: add here later"
-  },
-  {
-    "objectID": "links.html#contact",
-    "href": "links.html#contact",
-    "title": "Links",
-    "section": "Contact",
-    "text": "Contact\nchristian.porras@icahn.mssm.edu"
+    "text": "Research themes\nMy research program focuses on three connected themes:\n\nGenetic architecture and disease risk\nUnderstanding how human genetic variation contributes to psychiatric and neurodegenerative disease.\nCellular states and disease mechanisms\nUsing single-cell data to study microglia, macrophages, and cell-cell interaction networks in the human brain.\nTranslation and clinical relevance Connecting molecular findings to clinically meaningful mechanisms and potential therapeutic targets."
   }
 ]

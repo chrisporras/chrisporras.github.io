@@ -42,14 +42,5 @@ My research program focuses on three connected themes:
 2. **Cellular states and disease mechanisms**  
    Using single-cell data to study microglia, macrophages, and cell-cell interaction networks in the human brain.
 
-3. **Translation and clinical relevance**  
+3. **Translation and clinical relevance**
    Connecting molecular findings to clinically meaningful mechanisms and potential therapeutic targets.
-
-## What this site is for
-
-This site will serve as:
-
-- a professional academic homepage,
-- a readable web CV,
-- a place to link publications and profiles,
-- and, later, a home for essays and writing on science, medicine, technology, and society.

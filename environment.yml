@@ -1,0 +1,5 @@
+name: chrisporras-site
+channels:
+  - conda-forge
+dependencies:
+  - quarto

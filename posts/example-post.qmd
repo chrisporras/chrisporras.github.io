@@ -1,0 +1,21 @@
+---
+title: "Example post title"
+description: "One or two sentences summarizing the article, shown in the listing."
+date: 2026-01-01
+categories: [Science]
+draft: true
+---
+
+<!--
+Template for new articles.
+
+- Duplicate this file into posts/your-article-slug.qmd and edit.
+- `categories` should draw from: Science, Medicine, Technology, Society, Tutorials
+  (can list more than one).
+- Remove `draft: true` once ready to publish — draft posts render but are
+  excluded from the writing.qmd listing and show a draft banner.
+- `image: some-file.png` (relative to this post's folder) is optional and
+  shows a thumbnail in the listing.
+-->
+
+Article body goes here.
