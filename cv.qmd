@@ -4,7 +4,7 @@ title: "CV"
 
 **Christian A. Porras, Ph.D.**
 Icahn School of Medicine at Mount Sinai, Center for Disease Neurogenomics
-christian.porras@icahn.mssm.edu · [ORCID](https://orcid.org/0000-0002-2621-6753) · [Download full CV (PDF)](cv-full.pdf)
+[ORCID](https://orcid.org/0000-0002-2621-6753) · [Download full CV (PDF)](christianporras_cv.pdf)
 
 ## Education
 
@@ -23,7 +23,7 @@ christian.porras@icahn.mssm.edu · [ORCID](https://orcid.org/0000-0002-2621-6753
 - Choi SW, García-González J, Ruan Y, Wu HM, Porras C, Johnson J, Hoggart CJ, O'Reilly PF. *PRSet: Pathway-based polygenic risk score analyses and software.* PLoS Genetics. 2023.
 - Porras C, Lee D, Vicari JM, Spencer C, Pjanic M, Wang X, et al. *Plasticity of human microglia and brain perivascular macrophages in aging and Alzheimer's disease.* medRxiv. 2023.
 
-Full publication list, presentations, teaching, leadership, and awards are in the [full CV (PDF)](cv-full.pdf).
+Full publication list, presentations, teaching, leadership, and awards are in the [full CV (PDF)](christianporras_cv.pdf).
 
 ## Leadership & service
 
@@ -33,5 +33,7 @@ Full publication list, presentations, teaching, leadership, and awards are in th
 
 ## Selected awards
 
+- Medical Student Execellence in Teaching Award, ISMMS, 2026
+- American College of Neuropsychopharmacology Neer Peer Mentee, 2026
 - Dean's Team Science Award, ISMMS, 2025
 - Trainee Research Excellence Award, ASHG, 2023

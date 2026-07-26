@@ -30,7 +30,7 @@ My training spans statistical genetics, functional genomics, clinical research, 
 - Human genetics and statistical genomics
 - Single-cell and multi-omic analysis
 - Clinical research, ethics, and health equity
-- Science communication and writing
+- Science communication
 
 ## Research themes
 
