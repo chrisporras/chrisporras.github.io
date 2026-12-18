@@ -1,5 +1,10 @@
 ---
 title: "Research"
+description-meta: "Research on microglia in Alzheimer's disease, cell-cell communication across brain disorders, rare variants and polygenic risk, and free-clinic care."
+open-graph:
+  description: "Research on microglia in Alzheimer's disease, cell-cell communication across brain disorders, rare variants and polygenic risk, and free-clinic care."
+twitter-card:
+  description: "Research on microglia in Alzheimer's disease, cell-cell communication across brain disorders, rare variants and polygenic risk, and free-clinic care."
 ---
 
 I use human genetics and single-cell data to study how brain disorders develop, with a focus on immune cells and how cells signal to one another. I also do clinical research at a student-run free clinic. See [Publications](publications.qmd) for the full list of papers.

@@ -1,5 +1,10 @@
 ---
 title: "Publications"
+description-meta: "Publications by Christian A. Porras, Ph.D., including co-authored papers, PsychAD Consortium papers, preprints, and dissertation."
+open-graph:
+  description: "Publications by Christian A. Porras, Ph.D., including co-authored papers, PsychAD Consortium papers, preprints, and dissertation."
+twitter-card:
+  description: "Publications by Christian A. Porras, Ph.D., including co-authored papers, PsychAD Consortium papers, preprints, and dissertation."
 ---
 
 Also on [Google Scholar](https://scholar.google.com/citations?user=JBMnn6EAAAAJ) and [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Christian+Porras). Manuscripts under review and in preparation are listed in the [full CV (PDF)](christianporras_cv.pdf).

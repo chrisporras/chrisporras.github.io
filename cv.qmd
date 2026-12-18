@@ -1,5 +1,10 @@
 ---
 title: "CV"
+description-meta: "Curriculum vitae of Christian A. Porras, Ph.D.: education, current roles, selected publications, teaching, leadership, and awards."
+open-graph:
+  description: "Curriculum vitae of Christian A. Porras, Ph.D.: education, current roles, selected publications, teaching, leadership, and awards."
+twitter-card:
+  description: "Curriculum vitae of Christian A. Porras, Ph.D.: education, current roles, selected publications, teaching, leadership, and awards."
 ---
 
 **Christian A. Porras, Ph.D.**\
@@ -9,15 +14,15 @@ Icahn School of Medicine at Mount Sinai, Center for Disease Neurogenomics\
 ## Education
 
 - **M.D./Ph.D. Program**, Icahn School of Medicine at Mount Sinai (2020–present)
-  - Ph.D. in Biomedical Sciences, defended 2025, conferred January 2026 (advisor: Panos Roussos, MD, PhD; co-mentor: Donghoon Lee, PhD)
+  - Ph.D. in Biomedical Sciences, defended 2025, conferred January 2026 (advisor: Panos Roussos, M.D., Ph.D.; co-mentor: Donghoon Lee, Ph.D.)
   - Dissertation: [*Multi-omic Characterization of Neuroimmune Cell Taxonomy and Communication Across Multiple Neurodegenerative and Neuropsychiatric Disorders*](https://www.proquest.com/docview/3256615351)
   - M.D. expected June 2028
-- **B.A., Biological Sciences**, The University of Chicago (2016–2020), Quantitative Biology specialization, with honors (advisor: John Novembre, PhD)
+- **B.A., Biological Sciences**, The University of Chicago (2016–2020), Quantitative Biology specialization, with honors (advisor: John Novembre, Ph.D.)
 
 ## Current roles
 
-- **MD Candidate**, Icahn School of Medicine at Mount Sinai (ISMMS) (2020–present)
-- **Graduate Researcher**, Center for Disease Neurogenomics, ISMMS (2020–present)
+- **M.D./Ph.D. Student**, Icahn School of Medicine at Mount Sinai (ISMMS) (2020–present; Ph.D. completed, M.D. in progress)
+- **Graduate Researcher**, Center for Disease Neurogenomics, ISMMS (2020–present; doctoral research completed 2025)
 - **Co-Investigator and Lead Architect**, EHHOP CHARTS, a research database of deidentified records from the East Harlem Health Outreach Partnership (EHHOP) free clinic (2025–present)
 - **Cognitive Behavioral Therapy Provider**, EHHOP Mental Health Clinic (2025–present)
 - **Student Voting Member**, Executive Education Committee, ISMMS (2026–present)

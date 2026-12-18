@@ -70,48 +70,6 @@
     "text": "Dissertation\n\nPorras, C. A. (2025). Multi-omic characterization of neuroimmune cell taxonomy and communication across multiple neurodegenerative and neuropsychiatric disorders [Doctoral dissertation, Icahn School of Medicine at Mount Sinai]. ProQuest"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Christian A. Porras, Ph.D.",
-    "section": "",
-    "text": "I am a physician-scientist in training at the Icahn School of Medicine at Mount Sinai. I completed my PhD in 2025 and expect my MD in 2028. I study how genomic, cellular, and social mechanisms shape neuropsychiatric disease. My research combines human genomic data, single-cell multi-omic sequencing, and computational modeling to understand neuroimmune dysfunction in brain disorders.\nI am especially interested in questions that connect basic biology to clinical impact: how disease-associated cell states emerge, how cell-cell communication changes across aging and disease, and how these insights can guide more biologically grounded therapies.\nMy training spans statistical genetics, functional genomics, clinical research, ethics, mentorship, and teaching. I enjoy working across disciplines and communicating science clearly to both technical and general audiences."
-  },
-  {
-    "objectID": "index.html#current-interests",
-    "href": "index.html#current-interests",
-    "title": "Christian A. Porras, Ph.D.",
-    "section": "Current interests",
-    "text": "Current interests\n\nNeuropsychiatric disease biology\nNeuroimmune mechanisms in brain disorders\nHuman genetics and statistical genomics\nSingle-cell and multi-omic analysis\nClinical research, ethics, and health equity\nScience communication"
-  },
-  {
-    "objectID": "index.html#research-themes",
-    "href": "index.html#research-themes",
-    "title": "Christian A. Porras, Ph.D.",
-    "section": "Research themes",
-    "text": "Research themes\nMy research program focuses on three connected themes:\n\nGenetic architecture and disease risk\nUnderstanding how human genetic variation contributes to psychiatric and neurodegenerative disease.\nCellular states and disease mechanisms\nUsing single-cell data to study microglia, macrophages, and cell-cell interaction networks in the human brain.\nTranslation and clinical relevance\nConnecting molecular findings to clinically meaningful mechanisms and potential therapeutic targets.\n\nMore about my research."
-  },
-  {
-    "objectID": "index.html#recent-work",
-    "href": "index.html#recent-work",
-    "title": "Christian A. Porras, Ph.D.",
-    "section": "Recent work",
-    "text": "Recent work\n\nPlasticity of human microglia and brain perivascular macrophages in aging and Alzheimer’s disease, Nature Genetics, 2026 (co-first author)\nA multi-regional single-cell transcriptomic atlas of Parkinson’s disease, Nature Genetics, 2026\n\nSee all publications."
-  },
-  {
-    "objectID": "index.html#teaching",
-    "href": "index.html#teaching",
-    "title": "Christian A. Porras, Ph.D.",
-    "section": "Teaching",
-    "text": "Teaching\nI am building CREiGS TA Workshops, a work-in-progress teaching module for students in the Clinical Research Education in Genome Science (CREiGS) course. More about my teaching."
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "I am a physician-scientist in training at the Icahn School of Medicine at Mount Sinai, where I completed my PhD in 2025 and expect my MD in 2028. I study the molecular and cellular mechanisms underlying neuropsychiatric disease. My research integrates human genomic datasets, single-cell multi-omic sequencing, and computational modeling to identify mechanistic drivers of neuroimmune dysfunction in brain disorders.\nMy scientific training began in quantitative population genetics at the University of Chicago, where I developed spatial population genetic models and studied the distribution of deleterious rare alleles across geographic populations. I later expanded this work through pathway-based polygenic risk analyses and validation studies using biobank-scale datasets.\nDuring my PhD training at the Mount Sinai Center for Disease Neurogenomics, I shifted toward functional genomics in brain disease. I led projects using one of the largest single-cell transcriptomic cohorts of postmortem human prefrontal cortex to characterize microglial heterogeneity in aging and Alzheimer’s disease. That work, published in Nature Genetics in 2026, helped define disease-associated myeloid subtypes and neuroimmune cell-cell interaction patterns relevant to disease progression. My current work compares cell-cell communication across neuropsychiatric and neurodegenerative diseases as part of the PsychAD Consortium.\nIn the clinic, I provide cognitive behavioral therapy and longitudinal primary care, under supervision, at the East Harlem Health Outreach Partnership, Mount Sinai’s student-run free clinic. I also help build its research program.\nAlongside research, I have maintained sustained commitments to teaching, mentorship, ethics, and community-oriented clinical work. I have served in research leadership roles, taught across multiple settings, and supported trainee development through nonprofit and academic educational initiatives."
-  },
-  {
     "objectID": "cv.html",
     "href": "cv.html",
     "title": "CV",
@@ -123,14 +81,14 @@
     "href": "cv.html#education",
     "title": "CV",
     "section": "Education",
-    "text": "Education\n\nM.D./Ph.D. Program, Icahn School of Medicine at Mount Sinai (2020–present)\n\nPh.D. in Biomedical Sciences, defended 2025, conferred January 2026 (advisor: Panos Roussos, MD, PhD; co-mentor: Donghoon Lee, PhD)\nDissertation: Multi-omic Characterization of Neuroimmune Cell Taxonomy and Communication Across Multiple Neurodegenerative and Neuropsychiatric Disorders\nM.D. expected June 2028\n\nB.A., Biological Sciences, The University of Chicago (2016–2020), Quantitative Biology specialization, with honors (advisor: John Novembre, PhD)"
+    "text": "Education\n\nM.D./Ph.D. Program, Icahn School of Medicine at Mount Sinai (2020–present)\n\nPh.D. in Biomedical Sciences, defended 2025, conferred January 2026 (advisor: Panos Roussos, M.D., Ph.D.; co-mentor: Donghoon Lee, Ph.D.)\nDissertation: Multi-omic Characterization of Neuroimmune Cell Taxonomy and Communication Across Multiple Neurodegenerative and Neuropsychiatric Disorders\nM.D. expected June 2028\n\nB.A., Biological Sciences, The University of Chicago (2016–2020), Quantitative Biology specialization, with honors (advisor: John Novembre, Ph.D.)"
   },
   {
     "objectID": "cv.html#current-roles",
     "href": "cv.html#current-roles",
     "title": "CV",
     "section": "Current roles",
-    "text": "Current roles\n\nMD Candidate, Icahn School of Medicine at Mount Sinai (ISMMS) (2020–present)\nGraduate Researcher, Center for Disease Neurogenomics, ISMMS (2020–present)\nCo-Investigator and Lead Architect, EHHOP CHARTS, a research database of deidentified records from the East Harlem Health Outreach Partnership (EHHOP) free clinic (2025–present)\nCognitive Behavioral Therapy Provider, EHHOP Mental Health Clinic (2025–present)\nStudent Voting Member, Executive Education Committee, ISMMS (2026–present)"
+    "text": "Current roles\n\nM.D./Ph.D. Student, Icahn School of Medicine at Mount Sinai (ISMMS) (2020–present; Ph.D. completed, M.D. in progress)\nGraduate Researcher, Center for Disease Neurogenomics, ISMMS (2020–present; doctoral research completed 2025)\nCo-Investigator and Lead Architect, EHHOP CHARTS, a research database of deidentified records from the East Harlem Health Outreach Partnership (EHHOP) free clinic (2025–present)\nCognitive Behavioral Therapy Provider, EHHOP Mental Health Clinic (2025–present)\nStudent Voting Member, Executive Education Committee, ISMMS (2026–present)"
   },
   {
     "objectID": "cv.html#selected-publications",
@@ -161,32 +119,39 @@
     "text": "Selected awards\n\nMedical Student Excellence in Teaching Award, ISMMS, 2026\nNear-Peer Mentee Travel Funding, American College of Neuropsychopharmacology, 2025–2027\nDean’s Team Science Award, First Place, ISMMS, 2025\nTrainee Research Excellence Award, American Society of Human Genetics, 2023\nNIH Medical Scientist Training Program T32 Fellowship, 2020–2022"
   },
   {
-    "objectID": "links.html",
-    "href": "links.html",
-    "title": "Links",
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
     "section": "",
-    "text": "ORCID\nGoogle Scholar\nPubMed author page"
+    "text": "I am a physician-scientist in training at the Icahn School of Medicine at Mount Sinai, where I completed my Ph.D. in 2025 and expect my M.D. in 2028. I study the molecular and cellular mechanisms underlying neuropsychiatric disease. My research integrates human genomic datasets, single-cell multi-omic sequencing, and computational modeling to identify mechanistic drivers of neuroimmune dysfunction in brain disorders.\nMy scientific training began in quantitative population genetics at the University of Chicago, where I developed spatial population genetic models and studied the distribution of deleterious rare alleles across geographic populations. I later expanded this work through pathway-based polygenic risk analyses and validation studies using biobank-scale datasets.\nDuring my Ph.D. training at the Mount Sinai Center for Disease Neurogenomics, I shifted toward functional genomics in brain disease. I led projects using one of the largest single-cell transcriptomic cohorts of postmortem human prefrontal cortex to characterize microglial heterogeneity in aging and Alzheimer’s disease. That work, published in Nature Genetics in 2026, helped define disease-associated myeloid subtypes and neuroimmune cell-cell interaction patterns relevant to disease progression. My current work compares cell-cell communication across neuropsychiatric and neurodegenerative diseases as part of the PsychAD Consortium.\nIn the clinic, I provide cognitive behavioral therapy and longitudinal primary care, under supervision, at the East Harlem Health Outreach Partnership, Mount Sinai’s student-run free clinic. I also help build its research program.\nAlongside research, I have maintained sustained commitments to teaching, mentorship, ethics, and community-oriented clinical work. I have served in research leadership roles, taught across multiple settings, and supported trainee development through nonprofit and academic educational initiatives."
   },
   {
-    "objectID": "links.html#academic-profiles",
-    "href": "links.html#academic-profiles",
-    "title": "Links",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Christian A. Porras, Ph.D.",
     "section": "",
-    "text": "ORCID\nGoogle Scholar\nPubMed author page"
+    "text": "I am a physician-scientist in training at the Icahn School of Medicine at Mount Sinai. I completed my Ph.D. in 2025 and expect my M.D. in 2028. I use human genetics, single-cell sequencing, and computational modeling to study how immune cells contribute to neuropsychiatric and neurodegenerative disease."
   },
   {
-    "objectID": "links.html#professional-links",
-    "href": "links.html#professional-links",
-    "title": "Links",
-    "section": "Professional links",
-    "text": "Professional links\n\nGitHub\nLinkedIn"
+    "objectID": "index.html#recent-work",
+    "href": "index.html#recent-work",
+    "title": "Christian A. Porras, Ph.D.",
+    "section": "Recent work",
+    "text": "Recent work\n\nPlasticity of human microglia and brain perivascular macrophages in aging and Alzheimer’s disease, Nature Genetics, 2026 (co-first author)\nA multi-regional single-cell transcriptomic atlas of Parkinson’s disease, Nature Genetics, 2026\n\nSee all publications."
   },
   {
-    "objectID": "links.html#contact",
-    "href": "links.html#contact",
-    "title": "Links",
-    "section": "Contact",
-    "text": "Contact\nchristian.porras@icahn.mssm.edu"
+    "objectID": "index.html#research",
+    "href": "index.html#research",
+    "title": "Christian A. Porras, Ph.D.",
+    "section": "Research",
+    "text": "Research\nMy work asks how genetic variation contributes to brain disorders, how disease-associated states emerge in microglia and macrophages, and how communication between brain cells changes with aging and disease. The goal is to connect these findings to potential treatments. I also do clinical research at Mount Sinai’s student-run free clinic. More about my research."
+  },
+  {
+    "objectID": "index.html#teaching",
+    "href": "index.html#teaching",
+    "title": "Christian A. Porras, Ph.D.",
+    "section": "Teaching",
+    "text": "Teaching\nI am building CREiGS TA Workshops, a work-in-progress teaching module for students in the Clinical Research Education in Genome Science (CREiGS) course. More about my teaching."
   },
   {
     "objectID": "research.html",

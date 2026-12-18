@@ -1,5 +1,10 @@
 ---
 title: "Teaching"
+description-meta: "Courses taught by Christian A. Porras, Ph.D., at Mount Sinai, Harvard, and the University of Chicago, plus the CREiGS TA Workshops."
+open-graph:
+  description: "Courses taught by Christian A. Porras, Ph.D., at Mount Sinai, Harvard, and the University of Chicago, plus the CREiGS TA Workshops."
+twitter-card:
+  description: "Courses taught by Christian A. Porras, Ph.D., at Mount Sinai, Harvard, and the University of Chicago, plus the CREiGS TA Workshops."
 ---
 
 ## CREiGS TA Workshops

@@ -7,49 +7,35 @@ about:
   image-shape: round
   image-alt: "Portrait of Christian Porras"
   links:
-    - icon: orcid
+    - icon: person-badge
       text: ORCID
       href: https://orcid.org/0000-0002-2621-6753
     - icon: mortarboard
       text: Google Scholar
       href: https://scholar.google.com/citations?user=JBMnn6EAAAAJ
+    - icon: journal-medical
+      text: PubMed
+      href: https://pubmed.ncbi.nlm.nih.gov/?term=Christian+Porras
     - icon: github
       text: GitHub
       href: https://github.com/chrisporras
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/cporras
     - icon: envelope
       text: Email
       href: mailto:christian.porras@icahn.mssm.edu
+description-meta: "Christian A. Porras, Ph.D., is a physician-scientist in training at Mount Sinai who studies the genetics and neuroimmune biology of brain disorders."
+open-graph:
+  description: "Christian A. Porras, Ph.D., is a physician-scientist in training at Mount Sinai who studies the genetics and neuroimmune biology of brain disorders."
+twitter-card:
+  description: "Christian A. Porras, Ph.D., is a physician-scientist in training at Mount Sinai who studies the genetics and neuroimmune biology of brain disorders."
+toc: false
+aliases:
+  - links.html
 ---
 
-I am a physician-scientist in training at the Icahn School of Medicine at Mount Sinai. I completed my PhD in 2025 and expect my MD in 2028. I study how genomic, cellular, and social mechanisms shape neuropsychiatric disease. My research combines human genomic data, single-cell multi-omic sequencing, and computational modeling to understand neuroimmune dysfunction in brain disorders.
-
-I am especially interested in questions that connect basic biology to clinical impact: how disease-associated cell states emerge, how cell-cell communication changes across aging and disease, and how these insights can guide more biologically grounded therapies.
-
-My training spans statistical genetics, functional genomics, clinical research, ethics, mentorship, and teaching. I enjoy working across disciplines and communicating science clearly to both technical and general audiences.
-
-## Current interests
-
-- Neuropsychiatric disease biology
-- Neuroimmune mechanisms in brain disorders
-- Human genetics and statistical genomics
-- Single-cell and multi-omic analysis
-- Clinical research, ethics, and health equity
-- Science communication
-
-## Research themes
-
-My research program focuses on three connected themes:
-
-1. **Genetic architecture and disease risk**  
-   Understanding how human genetic variation contributes to psychiatric and neurodegenerative disease.
-
-2. **Cellular states and disease mechanisms**  
-   Using single-cell data to study microglia, macrophages, and cell-cell interaction networks in the human brain.
-
-3. **Translation and clinical relevance**  
-   Connecting molecular findings to clinically meaningful mechanisms and potential therapeutic targets.
-
-[More about my research](research.qmd).
+I am a physician-scientist in training at the Icahn School of Medicine at Mount Sinai. I completed my Ph.D. in 2025 and expect my M.D. in 2028. I use human genetics, single-cell sequencing, and computational modeling to study how immune cells contribute to neuropsychiatric and neurodegenerative disease.
 
 ## Recent work
 
@@ -57,6 +43,10 @@ My research program focuses on three connected themes:
 - [A multi-regional single-cell transcriptomic atlas of Parkinson's disease](https://doi.org/10.1038/s41588-026-02834-1), *Nature Genetics*, 2026
 
 See all [publications](publications.qmd).
+
+## Research
+
+My work asks how genetic variation contributes to brain disorders, how disease-associated states emerge in microglia and macrophages, and how communication between brain cells changes with aging and disease. The goal is to connect these findings to potential treatments. I also do clinical research at Mount Sinai's student-run free clinic. [More about my research](research.qmd).
 
 ## Teaching
 

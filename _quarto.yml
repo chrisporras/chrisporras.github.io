@@ -12,6 +12,13 @@ website:
   title: "Christian A. Porras, Ph.D."
   site-url: "https://christianporras.com"
   description: "Academic website for Christian Porras: physician-scientist in training, researcher, educator."
+  favicon: favicon.png
+  open-graph:
+    image: portrait.jpg
+    image-alt: "Portrait of Christian Porras"
+  twitter-card:
+    image: portrait.jpg
+    card-style: summary
   navbar:
     background: light
     left:
@@ -27,8 +34,6 @@ website:
         text: Teaching
       - href: cv.qmd
         text: CV
-      - href: links.qmd
-        text: Links
     right:
       - icon: github
         href: https://github.com/chrisporras

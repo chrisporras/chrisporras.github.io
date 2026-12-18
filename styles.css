@@ -29,3 +29,26 @@ img {
   box-shadow: 0 4px 12px rgba(0,0,0,0.1);
   border-radius: 8px;
 }
+
+/* Keep page titles off the top edge of the card */
+#quarto-content main.content {
+  padding-top: 1.5rem;
+}
+
+/* On phones, wrap the homepage buttons instead of stacking them full width */
+@media (max-width: 991.98px) {
+  div.quarto-about-trestles .about-entity .about-links {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+  }
+
+  div.quarto-about-trestles .about-entity .about-links .about-link {
+    width: auto;
+    margin: 0;
+    padding: 0.25rem 0.6rem;
+    font-size: 0.9rem;
+  }
+}
