@@ -16,4 +16,12 @@ For more about the course, see [our paper on CREiGS](https://doi.org/10.1186/s12
 
 ## Courses
 
-My other teaching is listed on my [CV](cv.qmd#teaching).
+### The University of Chicago
+
+**Teaching Assistant**
+
+- Math Methods for Biological Sciences (Fall 2019, Winter 2020)
+- Introduction to Quantitative Modeling in Biology (Spring 2018, Winter 2019, Spring 2019, Spring 2020)
+- Genetics: Diseases and Ethical Implications (Summer 2018, Summer 2019)
+
+My teaching at Mount Sinai and Harvard is listed on my [CV](cv.qmd#teaching).
