@@ -1,106 +1,303 @@
 ---
-title: "Christian A. Porras — Curriculum Vitae"
+title: "Christian A. Porras, Ph.D."
+subtitle: "Curriculum Vitae"
 format:
   pdf:
     documentclass: article
+    geometry: margin=1in
+    colorlinks: true
 ---
 
-## Contact
+## Personal Information
 
-**Christian A. Porras, Ph.D.**
-Icahn School of Medicine at Mount Sinai
-Center for Disease Neurogenomics
-New York, NY
-christian.porras@icahn.mssm.edu
-[ORCID](https://orcid.org/0000-0002-2621-6753)
+**Office Address:** Center for Disease Neurogenomics, Icahn School of Medicine at Mount Sinai, 1 Gustave L. Levy Place, New York, NY 10029-5674
+
+**Primary Email:** <christian.porras@icahn.mssm.edu>
+
+**ORCID ID:** <https://orcid.org/0000-0002-2621-6753>
+
+**Website:** <https://christianporras.com>
 
 ## Education
 
-**Icahn School of Medicine at Mount Sinai**
-M.D./Ph.D. training
-Dissertation advisors: Panos Roussos, MD, PhD; Donghoon Lee, PhD
-Ph.D. defended September 2025
+**June 2020 – Present: Icahn School of Medicine at Mount Sinai (ISMMS), New York, NY**
 
-**The University of Chicago**
-B.A., Biological Sciences
-Specialization in Quantitative Biology, with honors
-Honors thesis advisor: John Novembre, PhD
+- M.D./Ph.D. Program
+- Ph.D. in Biomedical Sciences, defended 2025, conferred January 2026
+- M.D. expected June 2028
+- Dissertation: *Multi-omic Characterization of Neuroimmune Cell Taxonomy and Communication Across Multiple Neurodegenerative and Neuropsychiatric Disorders*
+- Dissertation Advisor: Panos Roussos, M.D., Ph.D.
+- Co-mentor: Donghoon Lee, Ph.D.
 
-## Academic positions
+**June 2016 – June 2020: The University of Chicago, Chicago, IL**
 
-- **Co-Principal Investigator**, EHHOP CHARTS, East Harlem Health Outreach Partnership, 2025–present
-- **Chief Research Director**, East Harlem Health Outreach Partnership, 2025–2026
-- **Teaching Fellow**, Harvard T.H. Chan School of Public Health, 2024, 2025
-- **Graduate Researcher**, Icahn School of Medicine at Mount Sinai, 2020–present
-- **Teaching Assistant**, Icahn School of Medicine at Mount Sinai, 2021–present
-- **Primary Reviewer / Board Member**, ISMMS Institutional Review Board, 2022–present
-- **Undergraduate Research Assistant**, University of Chicago, 2016–2020
-- **Teaching Assistant**, University of Chicago, 2017–2020
+- Bachelor of Arts in Biological Sciences
+- Specialization in Quantitative Biology, with honors
+- Honors Thesis: *Simulating the Geographic Distribution of Rare Deleterious Alleles* (2020)
+- Honors Thesis Advisor: John Novembre, Ph.D.
 
-## Research summary
+## Honors and Awards
 
-My research focuses on neuropsychiatric disease biology, statistical genetics, single-cell transcriptomics, and neuroimmune mechanisms in human brain disease. I have worked on population genetics, pathway-based risk analysis, and single-cell functional genomics of aging and Alzheimer's disease.
+- **2026:** Medical Student Excellence in Teaching Award, Institute for Medical Education, ISMMS
+- **2025 – 2027:** Near-Peer Mentee Travel Funding, American College of Neuropsychopharmacology (ACNP); invited funding to present at the 2026 and 2027 Annual Meetings
+- **2025:** STAR Recognition, Mount Sinai Health System
+- **2023:** Trainee Research Excellence Award, American Society of Human Genetics (ASHG); top 60 of 5,000 abstracts
+- **2022:** Finalist, Inaugural MD++ Datathon; national medical student competition; 1 of 8 finalists from 35 registered teams. Project: *TechKnowledge: Leveraging national weather data to predict asthma hospitalization severity* (J. Dullea, P. Henson, C. Lopez, D. Luna, and C. Porras)
+- **2020:** Rhodes Scholarship Local Finalist, The University of Chicago
+- **2020:** Howell Murray Alumni Association Award, The University of Chicago; 15 recipients from 1,800 fourth-year students
+- **2020:** Stanek Prize for Undergraduate Excellence, The University of Chicago; 2 recipients from 1,800 fourth-year students
+- **2019:** Reviewers' Choice Abstract, ASHG
+- **2019:** National Chapter of the Year, SACNAS; awarded to UChicago SACNAS during term as president
+- **2019:** ABRCMS National Conference Travel Award
+- **2018 – 2020:** Hispanic Scholarship Fund Scholar
+- **2018:** SACNAS National Conference Travel Award
+- **2017:** College Outstanding New Leader, The University of Chicago; 2 recipients from 1,800 first-year students
+- **2016 – 2020:** QuestBridge National College Match Scholarship; full four-year undergraduate scholarship
 
-## Publications
+## Grants and Fellowships
 
-### Journal articles
+- **2025:** Dean's Team Science Award (\$10,000), First Place, ISMMS; grant for collaborative science
+- **2020 – 2022:** NIH Medical Scientist Training Program (MSTP) T32 Fellowship, ISMMS
+- **2017 – 2020:** Biological Sciences Research Fellowship, The University of Chicago
 
-- Blanc J, Steiner MC, Blake LE, Gibbons E, Ianni-Ravn MK, Morgan R, Parkinson S, Porras C, Zhong E. *Ten simple rules for success as a trainee-led outreach organization in computational biology education.* PLOS Computational Biology. 2025.
-- Steiner MC, Rice DP, Biddanda A, Ianni-Ravn MK, Porras C, Novembre J. *Study design and the sampling of deleterious rare variants in biobank-scale datasets.* PNAS. 2025.
-- Choi SW, García-González J, Ruan Y, Wu HM, Porras C, Johnson J, Hoggart CJ, O'Reilly PF. *PRSet: Pathway-based polygenic risk score analyses and software.* PLoS Genetics. 2023.
-- Dullea JT, Vasan V, Devarajan A, Ali M, Nichols N, Chaluts D, Henson P, Porras C, Lopez C, Luna D, Liou L, Bederson J, Shrivastava RK. *Utilization of palliative care services among patients with malignant brain tumors.* Neurosurgery. 2023.
-- Vasan V, Dullea JT, Devarajan A, Vasa D, Ali M, Nichols N, Henson P, Porras C, Lopez C, Luna D, Liou L, Iloreta AM, Govindaraj S, Bederson J, Shrivastava RK. *Predictors of prolonged length of stay after pituitary adenoma resection.* American Journal of Rhinology and Allergy. 2023.
+## Peer-Reviewed Publications (N = 8; 1 as first author, including shared)
 
-### Preprints
+‡ Equal contribution (co-first authors).
 
-- Porras C, Lee D, Vicari JM, Spencer C, Pjanic M, Wang X, Kinrot S, Weiler P, Kosoy R, Bendl J, Prashant NM, Psychogyiou K, Malakates P, Hennigan E, Fortes JM, Zheng S, Therrien K, Mathur D, Kleopoulos SP, et al. *Plasticity of human microglia and brain perivascular macrophages in aging and Alzheimer's disease.* medRxiv. 2023.
-- Clarence T, Masse N, Porras C, et al. *A Transcriptomic Roadmap of Parkinson's Disease Progression at Single Cell Resolution.* medRxiv. 2025.
+- Clarence, T., Masse, N. Y., **Porras, C.**, Cao, X., N. M., P., Tsetsos, F., Berretta, S., Haroutunian, V., Vontell, R., Vance, J. M., Davis, D. A., Scott, W. K., Hoffman, G., Fullard, J. F., Lee, D., Bendl, J., & Roussos, P. (2026). A multi-regional single-cell transcriptomic atlas of Parkinson's disease. *Nature Genetics*. Advance online publication. <https://doi.org/10.1038/s41588-026-02834-1>
+- Deshpande, R., Tomalin, L., Hutson, Y., Enders, F., Golbeck, A. L., Heyliger, S., Lawrence, S., Zhong, X., **Porras, C.**, Ozbek, U., & Benn, E. K. T. (2026). The CREiGS short course: A hybrid educational initiative for increasing research capacity in clinical genome science. *BMC Medical Education*. Advance online publication. <https://doi.org/10.1186/s12909-026-10981-6>
+- Lee, D.‡, Vicari, J. M.‡, **Porras, C.**‡, Spencer, C.‡, Pjanic, M., Wang, X., Kinrot, S., Weiler, P., Kosoy, R., Bendl, J., N. M., P., Psychogyiou, K., Malakates, P., Hennigan, E., Monteiro Fortes, J., Zheng, S., Therrien, K., Mathur, D., Kleopoulos, S. P., Shao, Z., Argyriou, S., Alvia, M., Casey, C., Hong, A., Beaumont, K. G., Sebra, R., Kellner, C. P., Bennett, D. A., Yuan, G.-C., Voloudakis, G., Theis, F. J., Haroutunian, V., Hoffman, G. E., Fullard, J. F., & Roussos, P. (2026). Plasticity of human microglia and brain perivascular macrophages in aging and Alzheimer's disease. *Nature Genetics, 58*(9), 2152–2163. <https://doi.org/10.1038/s41588-026-02716-6>
+- Blanc, J., Steiner, M. C., Blake, L. E., Gibbons, E., Ianni-Ravn, M. K., Morgan, R. C., Parkinson, S., **Porras, C.**, & Zhong, E. (2025). Ten simple rules for success as a trainee-led outreach organization in computational biology education. *PLOS Computational Biology, 21*(7), e1013281. <https://doi.org/10.1371/journal.pcbi.1013281>
+- Steiner, M. C., Rice, D. P., Biddanda, A., Ianni-Ravn, M. K., **Porras, C.**, & Novembre, J. (2025). Study design and the sampling of deleterious rare variants in biobank-scale datasets. *Proceedings of the National Academy of Sciences, 122*(23), e2425196122. <https://doi.org/10.1073/pnas.2425196122>
+- Vasan, V., Dullea, J. T., Devarajan, A., Vasa, D., Ali, M., Nichols, N., Henson, P., **Porras, C.**, Lopez, C., Luna, D., Liou, L., Iloreta, A. M., Govindaraj, S., Bederson, J., & Shrivastava, R. K. (2023). Predictors of prolonged length of stay after pituitary adenoma resection: A large cohort analysis using the National Inpatient Sample (2016–2019). *American Journal of Rhinology & Allergy, 37*(6), 758–765. <https://doi.org/10.1177/19458924231193527>
+- Dullea, J. T., Vasan, V., Devarajan, A., Ali, M., Nichols, N., Chaluts, D., Henson, P., **Porras, C.**, Lopez, C., Luna, D., Liou, L., Bederson, J., & Shrivastava, R. K. (2023). Utilization of palliative care services among patients with malignant brain tumors: An analysis of the National Inpatient Sample (2016–2019). *Neurosurgery, 93*(2), 419–426. <https://doi.org/10.1227/neu.0000000000002428>
+- Choi, S. W., García-González, J., Ruan, Y., Wu, H. M., **Porras, C.**, Johnson, J., Hoggart, C. J., & O'Reilly, P. F. (2023). PRSet: Pathway-based polygenic risk score analyses and software. *PLOS Genetics, 19*(2), e1010624. <https://doi.org/10.1371/journal.pgen.1010624>
 
-## Selected works in progress
+## Consortium Publications (N = 7)
 
-- *Cell-cell interactome dysregulation in neuropsychiatric disease*
-- *Telepsychiatry outcomes throughout the COVID-19 pandemic in a free clinic*
-- *A transcriptomic roadmap of Parkinson's disease progression at single-cell resolution*
+Contributed as a member of the PsychAD Consortium, a named author on each paper below.
 
-## Selected presentations
+- Lee, D., Koutrouli, M., Masse, N. Y., et al., & PsychAD Consortium (including **Porras, C.**). (2026). Single-cell atlas of transcriptomic vulnerability across brain disorders. *Nature, 657*(8133), 988–1002. <https://doi.org/10.1038/s41586-025-09573-z>
+- Yang, H., Clarence, T., Scott, M. R., et al., & PsychAD Consortium (including **Porras, C.**). (2026). Lifespan single-cell transcriptomic atlas of the human prefrontal cortex. *Nature, 657*(8133), 1003–1015. <https://doi.org/10.1038/s41586-026-10271-7>
+- Venkatesh, S., Kosoy, R., Wu, Z., et al., & PsychAD Consortium (including **Porras, C.**). (2026). Single-nucleus transcriptome-wide association study of human brain disorders. *Nature, 657*(8133), 1016–1026. <https://doi.org/10.1038/s41586-026-10836-6>
+- He, C., Li, A. Z., Hanthanan Arachchilage, K., et al., & PsychAD Consortium (including **Porras, C.**). (2026). AI-based characterization of Alzheimer's disease phenotypes from population-scale single-cell data. *Nature Medicine, 32*(10), 3682–3694. <https://doi.org/10.1038/s41591-025-04128-1>
+- Zeng, B., Yang, H., N. M., P., et al., & PsychAD Consortium (including **Porras, C.**). (2026). Single-nucleus atlas of cell-type specific genetic regulation in the human brain. *Nature Genetics*. <https://doi.org/10.1038/s41588-026-02733-5>
+- Chandrashekar, P. B., Alatkar, S. A., Cohen Kalafut, N., et al., & PsychAD Consortium (including **Porras, C.**). (2026). Personalized single-cell transcriptomics reveals molecular diversity in Alzheimer's disease. *Nature Communications, 17*(1), 9596. <https://doi.org/10.1038/s41467-026-72310-1>
+- Fullard, J. F., N. M., P., Lee, D., et al., & PsychAD Consortium (including **Porras, C.**). (2025). Population-scale cross-disorder atlas of the human prefrontal cortex at single-cell resolution. *Scientific Data, 12*(1), 954. <https://doi.org/10.1038/s41597-025-04687-5>
 
-- "Deciphering human brain cellular crosstalk in the context of neuropsychiatric disease," American Society of Human Genetics, 2023
-- "Effective organizing for equitable science," SACNAS National Conference, 2019
-- "Spatial population genetic model for deleterious alleles," Midstates Math and Science Symposium, 2018
+## Manuscripts Under Review or in Revision (N = 4; 1 as first author, including shared)
 
-## Teaching
+‡ Equal contribution (co-first authors).
 
-- Ethical and Regulatory Issues in Human Research, Harvard T.H. Chan School of Public Health
-- Clinical Research Education in Genome Science, ISMMS
-- Introduction to R, ISMMS
-- Structures: Medical Anatomy, ISMMS
-- Intro. to Bioinformatics, ISMMS
-- Intro. to Quant. Modeling in Biology, University of Chicago
+- **Porras, C. A.**‡, Afreen, R.‡, Elikan, A.‡, Toh, P., Agudelo, E., Matos, T., Kanpa, V. N., Powell, S. K., Appel, J. M., & Katz, C. (Under review, revised and resubmitted). Comparison of symptom burden between telepsychiatry and in-person care across the COVID-19 pandemic in a student-run free clinic. Manuscript under review with *BMJ Open Quality*.
+- Pjanic, M., Kinrot, S., Wang, X., Cao, X., **Porras, C.**, Murphy, S. R., N. M., P., Khamhoung, A., Clarence, T., Casey, C., Hong, A., Shao, Z., Liu, C., Mathur, D., Signaevski, M., Voloudakis, G., Hoffman, G. E., McAlpine, C. S., Haroutunian, V., Lee, D., Fullard, J. F., Bendl, J., & Roussos, P. (Submitted). Coordinated multicellular remodeling and barrier dysfunction of the human choroid plexus in Alzheimer's disease. Manuscript submitted to *Cell*.
+- Tsetsos, F., Song, L., Venkatesh, S., Dong, P., Kosoy, R., Burstein, D., **Porras, C.**, N. M., P., Hennigan, E., Casey, C., Argyriou, S., De Almeida, S., Sheu, L., Bercovitch, R., Clarence, T., Anyfantakis, M., Bennett, J., Gupta, S., Ma, A., Hao, K., Sukhavasi, K., Ruusalepp, A., Bjorkegren, J., Lee, D., Girdhar, K., Bendl, J., Fullard, J., & Voloudakis, G. (In revision). Multi-ancestry genetics of the neutrophil-to-lymphocyte ratio links immune regulation to cardiometabolic disease.
+- Ciocca, I., Hoang, D. T., Cukor, M., **Porras, C. A.**, & Appel, J. M. (Under review). Interpreter modality and communication quality: A survey of patients, providers, and interpreters in a free clinic.
 
-## Leadership
+## Manuscripts in Preparation (N = 4; 1 as first author)
 
-- Chief Research Director, East Harlem Health Outreach Partnership
-- Director, Mental Health Clinic Research, East Harlem Health Outreach Partnership
-- Senior Clinician, East Harlem Health Outreach Partnership
-- Career Mentor, Leadership Enterprise for a Diverse America
-- Co-Leader, Medicina en Español
-- Founder, Computational STEM Lab
-- President and Founder, UChicago SACNAS
+† Co-senior authors.
 
-## Awards and fellowships
+- **Porras, C.**, Chandrashekar, P. B., Sheu, L., Kosoy, R., Pjanic, M., Bendl, J., N. M., P., Voloudakis, G., Haroutunian, V., Hoffman, G. E., Fullard, J. F., Wang, D., Girdhar, K., Lee, D.†, & Roussos, P.† (In preparation). Cell-cell interactome changes across multiple neuropsychiatric and neurodegenerative diseases.
+- Steelman, M., Mohammad, A., **Porras, C.**, Sajjan, S., Hsu, A., Miles, M., Perez, J., Seligman, H., Gupta, A., & Holaday, L. (In preparation). Unrestricted food vouchers and glycemic control among low-income adults with diabetes not receiving SNAP. (Target journal: *Journal of General Internal Medicine*).
+- Nikitin, B. M., Frahm, T., Jiang, C., Metzger, A., Kohli, S., **Porras, C. A.**, Alpi, K. M., & Gupta, A. (In preparation). Identifying barriers to accessing healthcare through nominal group technique in a student-run free clinic serving an underserved community.
+- Dhar, M., **Porras, C. A.**, Hirschmann, J., & Appel, J. (In preparation). Exploring medical student perspectives on spiritual care delivery in a student-run free clinic.
 
-- ACNP Near-Peer Mentorship Program, 2025–2027
-- Dean's Team Science Award, ISMMS, 2025
-- Mount Sinai Health System STAR Recognition, 2025
-- Trainee Research Excellence Award, ASHG, 2023
-- Rhodes Scholarship local finalist, University of Chicago, 2020
-- Howell Murray Alumni Association Award, 2020
-- Stanek Prize for Undergraduate Excellence, 2020
-- National ABRCMS Conference Travel Award, 2019
-- Reviewers' Choice Abstract, ASHG, 2019
-- National SACNAS Conference Travel Award, 2018
+## Doctoral Dissertation
 
-## Memberships
+- **Porras, C. A.** (2025). *Multi-omic characterization of neuroimmune cell taxonomy and communication across multiple neurodegenerative and neuropsychiatric disorders* [Doctoral dissertation, Icahn School of Medicine at Mount Sinai]. ProQuest Dissertations & Theses. Copyright registered. <https://www.proquest.com/docview/3256615351>
 
-- American Society of Human Genetics
-- Society for the Advancement of Chicanos/Hispanics and Native Americans in STEM
+## Preprints (N = 1)
+
+- Vasan, V., Dullea, J. T., Devarajan, A., Nichols, N., Ali, M., Chaluts, D., Henson, P., **Porras, C.**, Lopez, C., Luna, D., Liou, L., Bederson, J., & Shrivastava, R. K. (2022). Patterns in the development of postoperative diabetes insipidus after pituitary adenoma resection: A 2016–2019 national analysis. *Research Square*. <https://doi.org/10.21203/rs.3.rs-2097305/v1>
+
+## Published Abstracts (N = 1)
+
+- Bendl, J., Pjanic, M., Kinrot, S., Cao, X., **Porras, C.**, Wang, X., N. M., P., Murphy, S., Casey, C., Shao, Z., Hong, A., Liu, C., Voloudakis, G., Lee, D., Fullard, J., & Roussos, P. (2026). Immune–epithelial remodeling axis in the human choroid plexus in Alzheimer's disease. *Alzheimer's & Dementia*. <https://doi.org/10.1002/alz71965_000467>
+
+## Posters and Presentations (N = 15)
+
+- **Porras, C.**, Chandrashekar, P. B., Sheu, L., Kosoy, R., Pjanic, M., Bendl, J., N. M., P., Voloudakis, G., Haroutunian, V., Hoffman, G. E., Fullard, J. F., Wang, D., Girdhar, K., Lee, D., & Roussos, P. (2027, January). *A vascular-glial cell-cell signaling program distinguishes Alzheimer's pathology from cognitive resilience in the human brain interactome.* [Poster presentation, upcoming]. 65th Annual Meeting of the American College of Neuropsychopharmacology, San Diego, CA.
+- **Porras, C.**, Chandrashekar, P. B., Sheu, L., Kosoy, R., Pjanic, M., Bendl, J., N. M., P., Voloudakis, G., Haroutunian, V., Hoffman, G. E., Fullard, J. F., Wang, D., Girdhar, K., Lee, D., & Roussos, P. (2026, January). *Cross-disorder dysregulation of intercellular communication reveals conserved mechanisms in human brain disorders.* [Poster presentation]. 64th Annual Meeting of the American College of Neuropsychopharmacology, Nassau, Bahamas.
+- Dhar, M., **Porras, C.**, & Appel, J. (2026). *Assessing medical students' attitudes towards spiritual health care: A survey of providers within a student-run free clinic.* [Poster presentation]. Institute for Medical Education (IME) Education Research Day, ISMMS, New York, NY.
+- Elikan, A., **Porras, C.**, Matos, T., & Katz, C. (2025). *Establishing a multi-disciplinary research program at a student-run free mental health clinic.* [Poster presentation]. IME Education Research Day, ISMMS, New York, NY.
+- **Porras, C.** (2024, October). *Intro to human subjects research and IRB approval for EHHOP scientists.* [Guest lecture, with Theodore Bania, M.D., Associate Dean for Human Subjects Research Protection]. Medical school course, ISMMS, New York, NY.
+- **Porras, C.** (2024). *Cell-cell interactome dysregulation in neuropsychiatric and neurodegenerative disease.* [Poster presentation]. American Society of Human Genetics, Denver, CO.
+- **Porras, C.** (2023). *Deciphering human brain cellular crosstalk in the context of neuropsychiatric disease.* [Oral presentation]. American Society of Human Genetics, Washington, D.C.
+- **Porras, C.** (2022). *The spatial distribution of rare deleterious alleles: Implications for study design.* [Poster presentation]. American Society of Human Genetics, Los Angeles, CA.
+- **Porras, C.** (2019, June). *Ethical considerations for human population genetics research.* [Guest lecture]. Undergraduate biology course, The University of Chicago, Chicago, IL.
+- **Porras, C.** (2019). *Effective organizing for equitable science.* [Oral presentation]. SACNAS National Conference, Honolulu, HI.
+- **Porras, C.** (2019). *A spatial model for disease allele evolution.* [Poster presentation]. American Society of Human Genetics, Houston, TX.
+- **Porras, C.** (2018). *Spatial population genetic model for deleterious alleles.* [Oral presentation]. Midstates Math and Science Symposium, Chicago, IL.
+- **Porras, C.** (2018). *Geographic spread of deleterious alleles.* [Poster presentation]. SACNAS National Conference, San Antonio, TX.
+- **Porras, C.** (2017). *Beta-propeller structural conservation.* [Poster presentation]. SACNAS National Conference, Salt Lake City, UT.
+- **Porras, C.** (2017). *Gold nanoparticle test for viral infection.* [Poster presentation]. NSF REU Symposium, Miami, FL.
+
+## Reviewer and Committee Experience
+
+- **July 2026 – Present:** Student Voting Member, Executive Education Committee, ISMMS; 13-member body that is the highest governing authority for the medical education curriculum, reviews and approves curriculum changes from subcommittees, and reports to the Dean of Medical Education
+- **2024 – 2025:** Admissions Committee Member, Medical Scientist Training Program (MSTP), ISMMS; interviewed M.D./Ph.D. applicants
+- **2024 – 2025:** Search Committee Member, MSTP Associate Director, ISMMS; interviewed faculty candidates
+- **2023:** Student Advisory Member, Phase 1 Assessments Subcommittee, Curriculum Redesign Committee, ISMMS; advised on development of the ASCEND medical school curriculum, which shortened the preclinical phase from 2 years to 1.5 years
+- **2022 – 2026:** Primary Reviewer and Board Member, ISMMS Institutional Review Board (IRB)
+- **2020 – 2024:** MSTP Recruitment Representative, ISMMS; selected and funded to recruit at national conferences: ABRCMS (2020, virtual) and SACNAS (2021, virtual; 2022, 2023, and 2024, in person)
+
+## Research Experience
+
+### Center for Disease Neurogenomics, Icahn School of Medicine at Mount Sinai
+
+Dissertation Advisor: Panos Roussos, M.D., Ph.D.\
+Co-mentor: Donghoon Lee, Ph.D.
+
+**Role: Graduate Researcher**, 2020 – Present
+
+Description: Genetics and single-cell transcriptomics of neuropsychiatric and neurodegenerative disease, including Alzheimer's disease, Parkinson's disease, and schizophrenia.
+
+- First author of the PsychAD cell-cell interactome study, which compares cell-cell communication across neuropsychiatric and neurodegenerative diseases.
+- Developed computational pipelines for cell-cell interaction modeling, surface proteomic integration, and multi-omic analysis.
+- Co-first author of a population-scale single-cell study of human microglia and perivascular macrophages in aging and Alzheimer's disease (*Nature Genetics*, 2026).
+- Co-author of a multi-regional single-cell atlas of Parkinson's disease (*Nature Genetics*, 2026).
+- Member of the PsychAD Consortium, whose coordinated collection of nine papers appears across the Nature journals (2025–2026), including three in *Nature*.
+
+### East Harlem Health Outreach Partnership (EHHOP) Research, Icahn School of Medicine at Mount Sinai
+
+**Co-Investigator and Lead Architect, EHHOP CHARTS**, 2025 – Present
+
+Description: IRB-approved database of deidentified clinic records, among the largest electronic health record databases in free clinics.
+
+- Designed the database architecture, protocol, and standard operating procedures and obtained IRB approval.
+- Serve as compliance officer for the project.
+
+**Chief Research Chair (Inaugural)**, January 2025 – 2026
+
+- Oversaw clinic research, managed communications with the IRB, and ensured IRB compliance.
+- Grew the student research team to more than 50 members.
+
+**Mental Health Clinic Research Chair**, February 2024 – January 2025
+
+- Designed and obtained IRB approval for a longitudinal telepsychiatry outcomes study; led the protocol, data architecture, and analytic framework.
+
+### The University of Chicago, Chicago, IL
+
+Honors Thesis Advisor: John Novembre, Ph.D.
+
+**Role: Undergraduate Research Assistant**, 2016 – 2020
+
+- Developed spatial simulation software modeling the evolution and detection of rare deleterious alleles; presented nationally and contributed to a PNAS publication (2025).
+
+## Clinical Training and Experience
+
+### EHHOP Mental Health Clinic (MHC), Icahn School of Medicine at Mount Sinai
+
+**Chief Teaching Senior (Incoming)**, 2027
+
+- Selected for the highest student leadership role in the clinic, overseeing care for approximately 50 patients and the training of approximately 30 student clinicians.
+- Mentor one graduate student interested in mental healthcare through clinical shadowing.
+
+**Teaching Senior**, 2026
+
+- Developed teaching rounds and led clinic days for student clinicians.
+
+**Cognitive Behavioral Therapy (CBT) Provider**, 2025 – Present
+
+Supervisor: Cindy Aaronson, Ph.D.
+
+- Completed approximately 100 hours of CBT and supervision, excluding training coursework, with three longitudinal patients (one for two years and two for one year each).
+- Completed EHHOP training courses in CBT, Advanced CBT, and psychodynamic therapy.
+
+### EHHOP Primary Care Clinic, Icahn School of Medicine at Mount Sinai
+
+**Chronic Care Senior Clinician**, March 2022 – Present
+
+- Manage primary care for uninsured patients with chronic conditions under physician supervision.
+- Completed approximately 100 hours of care across both chronic care roles, following the same two patients longitudinally for six years.
+
+**Chronic Care Junior Clinician**, September 2020 – March 2022
+
+- Began longitudinal primary care of the two patients followed through the present.
+
+## Teaching Experience (N = 18 course terms)
+
+Taught more than 400 students across undergraduate, graduate, and public health settings.
+
+### Icahn School of Medicine at Mount Sinai, New York, NY
+
+**Teaching Assistant**
+
+- **2023, 2024, 2026:** Clinical Research Education in Genome Science (CREiGS) Short Course; NIH/NHGRI-funded (R25HG011021)
+- **Fall 2024, 2025:** Introduction to R
+- **2025:** Advanced Cognitive Behavioral Therapy, EHHOP Mental Health Clinic
+- **Fall 2021:** Structures: Medical Anatomy
+- **Summer 2021:** Introduction to Bioinformatics
+
+### Harvard T.H. Chan School of Public Health, Boston, MA
+
+**Teaching Fellow**
+
+- **Summer 2024, 2025:** Ethical and Regulatory Issues in Human Research
+
+### The University of Chicago, Chicago, IL
+
+**Teaching Assistant**
+
+- **Fall 2019, Winter 2020:** Math Methods for Biological Sciences
+- **2018 – 2020:** Introduction to Quantitative Modeling in Biology; Spring 2018, Winter 2019, Spring 2019, Spring 2020
+- **Summer 2018, 2019:** Genetics: Diseases and Ethical Implications
+
+## Leadership, Mentorship, and Community Service
+
+### QuestBridge
+
+**Role: Professional Group Leader, Education, Academia, and Research**, 2026 – Present
+
+- Incoming mentor, QuestBridge Mentorship Program (2027).
+
+### Leadership Enterprise for a Diverse America (LEDA)
+
+**Role: Career Mentor and Invited Speaker**, August 2021 – August 2025
+
+- Advised more than 200 undergraduate students in the LEDA network on healthcare career planning.
+- Invited to represent medical and academic training at the 2025 LEDA Career Institute; led a session on applying to medical school.
+
+### EHHOP Technology Team, Icahn School of Medicine at Mount Sinai
+
+**Role: Team Member and Developer**, 2021 – 2023
+
+- Built and maintained a Twilio phone tree that triaged and directed all clinic calls for a student-run operation of several hundred volunteers.
+
+### First Generation Scholars, Icahn School of Medicine at Mount Sinai
+
+**Role: Co-Leader**, 2021
+
+- Developed community programming and mentorship for first-generation students in the medical and graduate schools.
+
+### Medicina en Español, New York, NY
+
+**Role: Co-Leader**, March 2021 – April 2022
+
+- Led Medical Spanish course logistics for 50 graduate and medical students.
+
+### Computational STEM Lab, Chicago, IL
+
+**Role: Founder**, June 2019 – June 2021
+
+- Led an educational nonprofit that introduced more than 100 underrepresented high school students in Chicago and New York to Python, with the Center for Excellence in Youth Education.
+
+### UChicago SACNAS, Chicago, IL
+
+**Role: President and Founder**, February 2017 – June 2020
+
+- Supported more than 500 SACNAS scientists and raised more than \$25,000 for three annual research conferences.
+
+## Professional Development
+
+- **2025 – 2027:** Near-Peer Mentorship Program Mentee, ACNP; one of 12 selected from 75 early-career scientists and clinicians
+- **2018:** SACNAS Leadership Institute; mentorship and career training
+- **2017:** LEDA Career Institute Fellow
+- **2016:** Chicago Academic Achievement Program Scholar, The University of Chicago
+
+## Professional Affiliations
+
+- American Psychiatric Association (APA)
+- American Society of Human Genetics (ASHG)
+- Society for Advancement of Chicanos/Hispanics and Native Americans in Science (SACNAS)
