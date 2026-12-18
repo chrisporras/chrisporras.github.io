@@ -1,0 +1,19 @@
+---
+title: "Teaching"
+---
+
+## CREiGS TA Workshops
+
+*Work in progress*
+
+I am building an online teaching module for students in the Clinical Research Education in Genome Science (CREiGS) short course at the Icahn School of Medicine at Mount Sinai, where I am a teaching assistant. It accompanies the weekly TA sessions with interactive figures that run in the browser and optional R coding worksheets, on topics such as PCA, UMAP, and clustering.
+
+The module is still being developed, so content may change.
+
+[Visit the CREiGS TA Workshops](https://christianporras.com/creigs-ta-workshops/)
+
+For more about the course, see [our paper on CREiGS](https://doi.org/10.1186/s12909-026-10981-6) in *BMC Medical Education* (2026).
+
+## Courses
+
+My other teaching is listed on my [CV](cv.qmd#teaching).

@@ -2,16 +2,13 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.7.32">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
 <title>Christian A. Porras, Ph.D.</title>
 <style>
-/* Default styles provided by pandoc.
-** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
-*/
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
 div.columns{display: flex; gap: min(4vw, 1.5em);}
@@ -38,10 +35,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-8fcafac56b2638b3b4fa9ed271f7b15c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-3d06289a1a3c101257fd4dee8314edfa.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -104,6 +101,10 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">CV</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="./teaching.html"> 
+<span class="menu-text">Teaching</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="./links.html"> 
 <span class="menu-text">Links</span></a>
   </li>  
@@ -140,6 +141,8 @@ ul.task-list li input[type="checkbox"] {
   <ul>
   <li><a href="#current-interests" id="toc-current-interests" class="nav-link active" data-scroll-target="#current-interests">Current interests</a></li>
   <li><a href="#research-themes" id="toc-research-themes" class="nav-link" data-scroll-target="#research-themes">Research themes</a></li>
+  <li><a href="#recent-work" id="toc-recent-work" class="nav-link" data-scroll-target="#recent-work">Recent work</a></li>
+  <li><a href="#teaching" id="toc-teaching" class="nav-link" data-scroll-target="#teaching">Teaching</a></li>
   </ul>
 </nav>
     </div>
@@ -197,6 +200,18 @@ Understanding how human genetic variation contributes to psychiatric and neurode
 Using single-cell data to study microglia, macrophages, and cell-cell interaction networks in the human brain.</p></li>
 <li><p><strong>Translation and clinical relevance</strong> Connecting molecular findings to clinically meaningful mechanisms and potential therapeutic targets.</p></li>
 </ol>
+</section>
+<section id="recent-work" class="level2">
+<h2 data-anchor-id="recent-work">Recent work</h2>
+<ul>
+<li><a href="https://doi.org/10.1038/s41588-026-02716-6">Plasticity of human microglia and brain perivascular macrophages in aging and Alzheimer’s disease</a>, <em>Nature Genetics</em>, 2026 (co-first author)</li>
+<li><a href="https://doi.org/10.1038/s41588-026-02834-1">A multi-regional single-cell transcriptomic atlas of Parkinson’s disease</a>, <em>Nature Genetics</em>, 2026</li>
+</ul>
+<p>See the <a href="./cv.html">CV</a> for more publications.</p>
+</section>
+<section id="teaching" class="level2">
+<h2 data-anchor-id="teaching">Teaching</h2>
+<p>I am building <a href="https://christianporras.com/creigs-ta-workshops/">CREiGS TA Workshops</a>, a work-in-progress teaching module for students in the Clinical Research Education in Genome Science (CREiGS) course. <a href="./teaching.html">More about my teaching</a>.</p>
 
 
 </section>
@@ -247,14 +262,13 @@ Using single-cell data to study microglia, macrophages, and cell-cell interactio
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-      const outerScaffold = trigger.parentElement.cloneNode(true);
-      const codeEl = outerScaffold.querySelector('code');
-      for (const childEl of codeEl.children) {
-        if (isCodeAnnotation(childEl)) {
-          childEl.remove();
+        const codeEl = trigger.previousElementSibling.cloneNode(true);
+        for (const childEl of codeEl.children) {
+          if (isCodeAnnotation(childEl)) {
+            childEl.remove();
+          }
         }
-      }
-      return codeEl.innerText;
+        return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy

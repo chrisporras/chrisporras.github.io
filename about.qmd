@@ -6,7 +6,9 @@ I am an MD/PhD candidate interested in the molecular and cellular mechanisms und
 
 My scientific training began in quantitative population genetics at the University of Chicago, where I developed spatial population genetic models and studied the distribution of deleterious rare alleles across geographic populations. I later expanded this work through pathway-based polygenic risk analyses and validation studies using biobank-scale datasets.
 
-During my PhD training at the Mount Sinai Center for Disease Neurogenomics, I shifted toward functional genomics in brain disease. I led projects using one of the largest single-cell transcriptomic cohorts of postmortem human prefrontal cortex to characterize microglial heterogeneity in aging and Alzheimer’s disease. That work helped define disease-associated myeloid subtypes and neuroimmune cell-cell interaction patterns relevant to disease progression.
+During my PhD training at the Mount Sinai Center for Disease Neurogenomics, I shifted toward functional genomics in brain disease. I led projects using one of the largest single-cell transcriptomic cohorts of postmortem human prefrontal cortex to characterize microglial heterogeneity in aging and Alzheimer’s disease. That work, published in [*Nature Genetics*](https://doi.org/10.1038/s41588-026-02716-6) in 2026, helped define disease-associated myeloid subtypes and neuroimmune cell-cell interaction patterns relevant to disease progression. My current work compares cell-cell communication across neuropsychiatric and neurodegenerative diseases as part of the PsychAD Consortium.
+
+In the clinic, I provide cognitive behavioral therapy and longitudinal primary care, under supervision, at the East Harlem Health Outreach Partnership, Mount Sinai's student-run free clinic. I also help build its research program.
 
 Alongside research, I have maintained sustained commitments to teaching, mentorship, ethics, and community-oriented clinical work. I have served in research leadership roles, taught across multiple settings, and supported trainee development through nonprofit and academic educational initiatives.
 

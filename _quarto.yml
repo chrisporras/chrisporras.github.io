@@ -20,6 +20,8 @@ website:
         text: About
       - href: cv.qmd
         text: CV
+      - href: teaching.qmd
+        text: Teaching
       - href: links.qmd
         text: Links
       - href: writing.qmd

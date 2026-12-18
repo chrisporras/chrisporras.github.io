@@ -8,32 +8,61 @@ Icahn School of Medicine at Mount Sinai, Center for Disease Neurogenomics
 
 ## Education
 
-- **M.D./Ph.D.**, Icahn School of Medicine at Mount Sinai — Ph.D. defended September 2025 (advisors: Panos Roussos, MD, PhD; Donghoon Lee, PhD)
-- **B.A., Biological Sciences**, The University of Chicago — Quantitative Biology specialization, with honors (advisor: John Novembre, PhD)
+- **M.D./Ph.D. Program**, Icahn School of Medicine at Mount Sinai (2020–present)
+  - Ph.D. in Biomedical Sciences, defended 2025, conferred January 2026 (advisor: Panos Roussos, MD, PhD; co-mentor: Donghoon Lee, PhD)
+  - Dissertation: [*Multi-omic Characterization of Neuroimmune Cell Taxonomy and Communication Across Multiple Neurodegenerative and Neuropsychiatric Disorders*](https://www.proquest.com/docview/3256615351)
+  - M.D. expected June 2028
+- **B.A., Biological Sciences**, The University of Chicago (2016–2020), Quantitative Biology specialization, with honors (advisor: John Novembre, PhD)
 
 ## Current roles
 
-- **Co-Principal Investigator**, EHHOP CHARTS, East Harlem Health Outreach Partnership (2025–present)
-- **MD Candidate**, Icahn School of Medicine at Mount Sinai (2020–present)
-- **Primary Reviewer / Board Member**, ISMMS Institutional Review Board (2023–2026)
+- **MD Candidate**, Icahn School of Medicine at Mount Sinai (ISMMS) (2020–present)
+- **Graduate Researcher**, Center for Disease Neurogenomics, ISMMS (2020–present)
+- **Co-Investigator and Lead Architect**, EHHOP CHARTS, a research database of deidentified records from the East Harlem Health Outreach Partnership (EHHOP) free clinic (2025–present)
+- **Cognitive Behavioral Therapy Provider**, EHHOP Mental Health Clinic (2025–present)
+- **Student Voting Member**, Executive Education Committee, ISMMS (2026–present)
 
 ## Selected publications
 
-- Steiner MC, Rice DP, Biddanda A, Ianni-Ravn MK, Porras C, Novembre J. *Study design and the sampling of deleterious rare variants in biobank-scale datasets.* PNAS. 2025.
-- Choi SW, García-González J, Ruan Y, Wu HM, Porras C, Johnson J, Hoggart CJ, O'Reilly PF. *PRSet: Pathway-based polygenic risk score analyses and software.* PLoS Genetics. 2023.
-- Porras C, Lee D, Vicari JM, Spencer C, Pjanic M, Wang X, et al. *Plasticity of human microglia and brain perivascular macrophages in aging and Alzheimer's disease.* medRxiv. 2023.
+‡ Equal contribution (co-first authors).
 
-Full publication list, presentations, teaching, leadership, and awards are in the [full CV (PDF)](christianporras_cv.pdf).
+- Lee D‡, Vicari JM‡, **Porras C**‡, Spencer C‡, et al. *Plasticity of human microglia and brain perivascular macrophages in aging and Alzheimer's disease.* Nature Genetics. 2026. [doi](https://doi.org/10.1038/s41588-026-02716-6)
+- Clarence T, Masse NY, **Porras C**, et al. *A multi-regional single-cell transcriptomic atlas of Parkinson's disease.* Nature Genetics. 2026. [doi](https://doi.org/10.1038/s41588-026-02834-1)
+- Deshpande R, Tomalin L, Hutson Y, et al., including **Porras C**. *The CREiGS short course: A hybrid educational initiative for increasing research capacity in clinical genome science.* BMC Medical Education. 2026. [doi](https://doi.org/10.1186/s12909-026-10981-6)
+- Steiner MC, Rice DP, Biddanda A, Ianni-Ravn MK, **Porras C**, Novembre J. *Study design and the sampling of deleterious rare variants in biobank-scale datasets.* PNAS. 2025. [doi](https://doi.org/10.1073/pnas.2425196122)
+- Choi SW, García-González J, Ruan Y, Wu HM, **Porras C**, Johnson J, Hoggart CJ, O'Reilly PF. *PRSet: Pathway-based polygenic risk score analyses and software.* PLOS Genetics. 2023. [doi](https://doi.org/10.1371/journal.pgen.1010624)
+
+### PsychAD Consortium
+
+I am a member of the PsychAD Consortium, a named author on these papers:
+
+- Lee D, Koutrouli M, Masse NY, et al., & PsychAD Consortium. *Single-cell atlas of transcriptomic vulnerability across brain disorders.* Nature. 2026. [doi](https://doi.org/10.1038/s41586-025-09573-z)
+- Yang H, Clarence T, Scott MR, et al., & PsychAD Consortium. *Lifespan single-cell transcriptomic atlas of the human prefrontal cortex.* Nature. 2026. [doi](https://doi.org/10.1038/s41586-026-10271-7)
+- Venkatesh S, Kosoy R, Wu Z, et al., & PsychAD Consortium. *Single-nucleus transcriptome-wide association study of human brain disorders.* Nature. 2026. [doi](https://doi.org/10.1038/s41586-026-10836-6)
+
+The full list of publications, presentations, and manuscripts in progress is in the [full CV (PDF)](christianporras_cv.pdf).
+
+## Teaching
+
+I have taught more than 400 students across undergraduate, graduate, and public health courses.
+
+- **Teaching Assistant**, Clinical Research Education in Genome Science (CREiGS) Short Course, ISMMS (2023, 2024, 2026). See the [workshop materials](teaching.qmd).
+- **Teaching Assistant**, Introduction to R, ISMMS (2024, 2025)
+- **Teaching Fellow**, Ethical and Regulatory Issues in Human Research, Harvard T.H. Chan School of Public Health (2024, 2025)
 
 ## Leadership & service
 
-- Chief Research Director, East Harlem Health Outreach Partnership
-- Teaching Fellow, Harvard T.H. Chan School of Public Health
-- Founder, Computational STEM Lab; President and Founder, UChicago SACNAS
+- Chief Research Chair (Inaugural), EHHOP, 2025–2026
+- Primary Reviewer and Board Member, ISMMS Institutional Review Board, 2022–2026
+- Admissions Committee Member, Medical Scientist Training Program, ISMMS, 2024–2025
+- Career Mentor, Leadership Enterprise for a Diverse America, 2021–2025
+- Founder, Computational STEM Lab, 2019–2021
+- President and Founder, UChicago SACNAS, 2017–2020
 
 ## Selected awards
 
-- Medical Student Execellence in Teaching Award, ISMMS, 2026
-- American College of Neuropsychopharmacology Neer Peer Mentee, 2026
-- Dean's Team Science Award, ISMMS, 2025
-- Trainee Research Excellence Award, ASHG, 2023
+- Medical Student Excellence in Teaching Award, ISMMS, 2026
+- Near-Peer Mentee Travel Funding, American College of Neuropsychopharmacology, 2025–2027
+- Dean's Team Science Award, First Place, ISMMS, 2025
+- Trainee Research Excellence Award, American Society of Human Genetics, 2023
+- NIH Medical Scientist Training Program T32 Fellowship, 2020–2022

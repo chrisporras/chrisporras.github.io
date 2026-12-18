@@ -44,3 +44,14 @@ My research program focuses on three connected themes:
 
 3. **Translation and clinical relevance**
    Connecting molecular findings to clinically meaningful mechanisms and potential therapeutic targets.
+
+## Recent work
+
+- [Plasticity of human microglia and brain perivascular macrophages in aging and Alzheimer's disease](https://doi.org/10.1038/s41588-026-02716-6), *Nature Genetics*, 2026 (co-first author)
+- [A multi-regional single-cell transcriptomic atlas of Parkinson's disease](https://doi.org/10.1038/s41588-026-02834-1), *Nature Genetics*, 2026
+
+See the [CV](cv.qmd) for more publications.
+
+## Teaching
+
+I am building [CREiGS TA Workshops](https://christianporras.com/creigs-ta-workshops/), a work-in-progress teaching module for students in the Clinical Research Education in Genome Science (CREiGS) course. [More about my teaching](teaching.qmd).
