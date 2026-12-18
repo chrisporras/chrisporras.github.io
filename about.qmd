@@ -2,7 +2,7 @@
 title: "About"
 ---
 
-I am an MD/PhD candidate interested in the molecular and cellular mechanisms underlying neuropsychiatric disease. My doctoral research integrates human genomic datasets, single-cell multi-omic sequencing, and computational modeling to identify mechanistic drivers of neuroimmune dysfunction in brain disorders.
+I am a physician-scientist in training at the Icahn School of Medicine at Mount Sinai, where I completed my PhD in 2025 and expect my MD in 2028. I study the molecular and cellular mechanisms underlying neuropsychiatric disease. My research integrates human genomic datasets, single-cell multi-omic sequencing, and computational modeling to identify mechanistic drivers of neuroimmune dysfunction in brain disorders.
 
 My scientific training began in quantitative population genetics at the University of Chicago, where I developed spatial population genetic models and studied the distribution of deleterious rare alleles across geographic populations. I later expanded this work through pathway-based polygenic risk analyses and validation studies using biobank-scale datasets.
 
@@ -11,5 +11,3 @@ During my PhD training at the Mount Sinai Center for Disease Neurogenomics, I sh
 In the clinic, I provide cognitive behavioral therapy and longitudinal primary care, under supervision, at the East Harlem Health Outreach Partnership, Mount Sinai's student-run free clinic. I also help build its research program.
 
 Alongside research, I have maintained sustained commitments to teaching, mentorship, ethics, and community-oriented clinical work. I have served in research leadership roles, taught across multiple settings, and supported trainee development through nonprofit and academic educational initiatives.
-
-Broadly, I am interested in how science, medicine, technology, and institutions shape human life.

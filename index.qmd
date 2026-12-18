@@ -5,10 +5,14 @@ about:
   template: trestles
   image: portrait.jpg
   image-shape: round
+  image-alt: "Portrait of Christian Porras"
   links:
     - icon: orcid
       text: ORCID
       href: https://orcid.org/0000-0002-2621-6753
+    - icon: mortarboard
+      text: Google Scholar
+      href: https://scholar.google.com/citations?user=JBMnn6EAAAAJ
     - icon: github
       text: GitHub
       href: https://github.com/chrisporras
@@ -17,7 +21,7 @@ about:
       href: mailto:christian.porras@icahn.mssm.edu
 ---
 
-I am an MD/PhD candidate interested in how genomic, cellular, and social mechanisms shape neuropsychiatric disease. My doctoral research combines human genomic data, single-cell multi-omic sequencing, and computational modeling to study neuroimmune dysfunction in brain disorders.
+I am a physician-scientist in training at the Icahn School of Medicine at Mount Sinai. I completed my PhD in 2025 and expect my MD in 2028. I study how genomic, cellular, and social mechanisms shape neuropsychiatric disease. My research combines human genomic data, single-cell multi-omic sequencing, and computational modeling to understand neuroimmune dysfunction in brain disorders.
 
 I am especially interested in questions that connect basic biology to clinical impact: how disease-associated cell states emerge, how cell-cell communication changes across aging and disease, and how these insights can guide more biologically grounded therapies.
 
@@ -42,15 +46,17 @@ My research program focuses on three connected themes:
 2. **Cellular states and disease mechanisms**  
    Using single-cell data to study microglia, macrophages, and cell-cell interaction networks in the human brain.
 
-3. **Translation and clinical relevance**
+3. **Translation and clinical relevance**  
    Connecting molecular findings to clinically meaningful mechanisms and potential therapeutic targets.
+
+[More about my research](research.qmd).
 
 ## Recent work
 
 - [Plasticity of human microglia and brain perivascular macrophages in aging and Alzheimer's disease](https://doi.org/10.1038/s41588-026-02716-6), *Nature Genetics*, 2026 (co-first author)
 - [A multi-regional single-cell transcriptomic atlas of Parkinson's disease](https://doi.org/10.1038/s41588-026-02834-1), *Nature Genetics*, 2026
 
-See the [CV](cv.qmd) for more publications.
+See all [publications](publications.qmd).
 
 ## Teaching
 

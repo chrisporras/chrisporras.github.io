@@ -9,7 +9,7 @@ draft: true
 <!--
 Template for new articles.
 
-- Duplicate this file into posts/your-article-slug.qmd and edit.
+- Duplicate this file into posts/your-article-slug.qmd (no leading underscore) and edit.
 - `categories` should draw from: Science, Medicine, Technology, Society, Tutorials
   (can list more than one).
 - Remove `draft: true` once ready to publish — draft posts render but are

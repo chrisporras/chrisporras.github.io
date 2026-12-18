@@ -1,17 +1,73 @@
 [
   {
-    "objectID": "writing.html",
-    "href": "writing.html",
-    "title": "Writing",
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
     "section": "",
-    "text": "No matching items"
+    "text": "Work in progress\nI am building an online teaching module for students in the Clinical Research Education in Genome Science (CREiGS) short course at the Icahn School of Medicine at Mount Sinai, where I am a teaching assistant. It accompanies the weekly TA sessions with interactive figures that run in the browser and optional R coding worksheets, on topics such as PCA, UMAP, and clustering.\nThe module is still being developed, so content may change.\nVisit the CREiGS TA Workshops\nFor more about the course, see our paper on CREiGS in BMC Medical Education (2026)."
+  },
+  {
+    "objectID": "teaching.html#creigs-ta-workshops",
+    "href": "teaching.html#creigs-ta-workshops",
+    "title": "Teaching",
+    "section": "",
+    "text": "Work in progress\nI am building an online teaching module for students in the Clinical Research Education in Genome Science (CREiGS) short course at the Icahn School of Medicine at Mount Sinai, where I am a teaching assistant. It accompanies the weekly TA sessions with interactive figures that run in the browser and optional R coding worksheets, on topics such as PCA, UMAP, and clustering.\nThe module is still being developed, so content may change.\nVisit the CREiGS TA Workshops\nFor more about the course, see our paper on CREiGS in BMC Medical Education (2026)."
+  },
+  {
+    "objectID": "teaching.html#courses",
+    "href": "teaching.html#courses",
+    "title": "Teaching",
+    "section": "Courses",
+    "text": "Courses\nMy other teaching is listed on my CV."
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "Also on Google Scholar and PubMed. Manuscripts under review and in preparation are listed in the full CV (PDF)."
+  },
+  {
+    "objectID": "publications.html#co-first-author",
+    "href": "publications.html#co-first-author",
+    "title": "Publications",
+    "section": "Co-first author",
+    "text": "Co-first author\n‡ Equal contribution.\n\nLee, D.‡, Vicari, J. M.‡, Porras, C.‡, Spencer, C.‡, Pjanic, M., Wang, X., Kinrot, S., Weiler, P., Kosoy, R., Bendl, J., N. M., P., Psychogyiou, K., Malakates, P., Hennigan, E., Monteiro Fortes, J., Zheng, S., Therrien, K., Mathur, D., Kleopoulos, S. P., Shao, Z., Argyriou, S., Alvia, M., Casey, C., Hong, A., Beaumont, K. G., Sebra, R., Kellner, C. P., Bennett, D. A., Yuan, G.-C., Voloudakis, G., Theis, F. J., Haroutunian, V., Hoffman, G. E., Fullard, J. F., & Roussos, P. (2026). Plasticity of human microglia and brain perivascular macrophages in aging and Alzheimer’s disease. Nature Genetics, 58(9), 2152–2163. DOI · Preprint"
+  },
+  {
+    "objectID": "publications.html#co-author",
+    "href": "publications.html#co-author",
+    "title": "Publications",
+    "section": "Co-author",
+    "text": "Co-author\n\nClarence, T., Masse, N. Y., Porras, C., Cao, X., N. M., P., Tsetsos, F., Berretta, S., Haroutunian, V., Vontell, R., Vance, J. M., Davis, D. A., Scott, W. K., Hoffman, G., Fullard, J. F., Lee, D., Bendl, J., & Roussos, P. (2026). A multi-regional single-cell transcriptomic atlas of Parkinson’s disease. Nature Genetics. Advance online publication. DOI\nDeshpande, R., Tomalin, L., Hutson, Y., Enders, F., Golbeck, A. L., Heyliger, S., Lawrence, S., Zhong, X., Porras, C., Ozbek, U., & Benn, E. K. T. (2026). The CREiGS short course: A hybrid educational initiative for increasing research capacity in clinical genome science. BMC Medical Education. Advance online publication. DOI\nBlanc, J., Steiner, M. C., Blake, L. E., Gibbons, E., Ianni-Ravn, M. K., Morgan, R. C., Parkinson, S., Porras, C., & Zhong, E. (2025). Ten simple rules for success as a trainee-led outreach organization in computational biology education. PLOS Computational Biology, 21(7), e1013281. DOI · PMC\nSteiner, M. C., Rice, D. P., Biddanda, A., Ianni-Ravn, M. K., Porras, C., & Novembre, J. (2025). Study design and the sampling of deleterious rare variants in biobank-scale datasets. Proceedings of the National Academy of Sciences, 122(23), e2425196122. DOI · Preprint · PMC\nVasan, V., Dullea, J. T., Devarajan, A., Vasa, D., Ali, M., Nichols, N., Henson, P., Porras, C., Lopez, C., Luna, D., Liou, L., Iloreta, A. M., Govindaraj, S., Bederson, J., & Shrivastava, R. K. (2023). Predictors of prolonged length of stay after pituitary adenoma resection: A large cohort analysis using the National Inpatient Sample (2016–2019). American Journal of Rhinology & Allergy, 37(6), 758–765. DOI\nDullea, J. T., Vasan, V., Devarajan, A., Ali, M., Nichols, N., Chaluts, D., Henson, P., Porras, C., Lopez, C., Luna, D., Liou, L., Bederson, J., & Shrivastava, R. K. (2023). Utilization of palliative care services among patients with malignant brain tumors: An analysis of the National Inpatient Sample (2016–2019). Neurosurgery, 93(2), 419–426. DOI\nChoi, S. W., García-González, J., Ruan, Y., Wu, H. M., Porras, C., Johnson, J., Hoggart, C. J., & O’Reilly, P. F. (2023). PRSet: Pathway-based polygenic risk score analyses and software. PLOS Genetics, 19(2), e1010624. DOI · PMC"
+  },
+  {
+    "objectID": "publications.html#psychad-consortium",
+    "href": "publications.html#psychad-consortium",
+    "title": "Publications",
+    "section": "PsychAD Consortium",
+    "text": "PsychAD Consortium\nI contributed to these papers as a member of the PsychAD Consortium, which is a named author on each.\n\nLee, D., Koutrouli, M., Masse, N. Y., et al., & PsychAD Consortium. (2026). Single-cell atlas of transcriptomic vulnerability across brain disorders. Nature, 657(8133), 988–1002. DOI · Preprint · PMC\nYang, H., Clarence, T., Scott, M. R., et al., & PsychAD Consortium. (2026). Lifespan single-cell transcriptomic atlas of the human prefrontal cortex. Nature, 657(8133), 1003–1015. DOI · Preprint · PMC\nVenkatesh, S., Kosoy, R., Wu, Z., et al., & PsychAD Consortium. (2026). Single-nucleus transcriptome-wide association study of human brain disorders. Nature, 657(8133), 1016–1026. DOI · PMC\nHe, C., Li, A. Z., Hanthanan Arachchilage, K., et al., & PsychAD Consortium. (2026). AI-based characterization of Alzheimer’s disease phenotypes from population-scale single-cell data. Nature Medicine, 32(10), 3682–3694. DOI · Preprint · PMC\nZeng, B., Yang, H., N. M., P., et al., & PsychAD Consortium. (2026). Single-nucleus atlas of cell-type specific genetic regulation in the human brain. Nature Genetics, 58(10), 2525–2534. DOI · Preprint · PMC\nChandrashekar, P. B., Alatkar, S. A., Cohen Kalafut, N., et al., & PsychAD Consortium. (2026). Personalized single-cell transcriptomics reveals molecular diversity in Alzheimer’s disease. Nature Communications, 17(1), 9596. DOI · PMC\nFullard, J. F., N. M., P., Lee, D., et al., & PsychAD Consortium. (2025). Population-scale cross-disorder atlas of the human prefrontal cortex at single-cell resolution. Scientific Data, 12(1), 954. DOI · PMC"
+  },
+  {
+    "objectID": "publications.html#preprints",
+    "href": "publications.html#preprints",
+    "title": "Publications",
+    "section": "Preprints",
+    "text": "Preprints\n\nVasan, V., Dullea, J. T., Devarajan, A., Nichols, N., Ali, M., Chaluts, D., Henson, P., Porras, C., Lopez, C., Luna, D., Liou, L., Bederson, J., & Shrivastava, R. K. (2022). Patterns in the development of postoperative diabetes insipidus after pituitary adenoma resection: A 2016–2019 national analysis. Research Square. DOI"
+  },
+  {
+    "objectID": "publications.html#dissertation",
+    "href": "publications.html#dissertation",
+    "title": "Publications",
+    "section": "Dissertation",
+    "text": "Dissertation\n\nPorras, C. A. (2025). Multi-omic characterization of neuroimmune cell taxonomy and communication across multiple neurodegenerative and neuropsychiatric disorders [Doctoral dissertation, Icahn School of Medicine at Mount Sinai]. ProQuest"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Christian A. Porras, Ph.D.",
     "section": "",
-    "text": "I am an MD/PhD candidate interested in how genomic, cellular, and social mechanisms shape neuropsychiatric disease. My doctoral research combines human genomic data, single-cell multi-omic sequencing, and computational modeling to study neuroimmune dysfunction in brain disorders.\nI am especially interested in questions that connect basic biology to clinical impact: how disease-associated cell states emerge, how cell-cell communication changes across aging and disease, and how these insights can guide more biologically grounded therapies.\nMy training spans statistical genetics, functional genomics, clinical research, ethics, mentorship, and teaching. I enjoy working across disciplines and communicating science clearly to both technical and general audiences."
+    "text": "I am a physician-scientist in training at the Icahn School of Medicine at Mount Sinai. I completed my PhD in 2025 and expect my MD in 2028. I study how genomic, cellular, and social mechanisms shape neuropsychiatric disease. My research combines human genomic data, single-cell multi-omic sequencing, and computational modeling to understand neuroimmune dysfunction in brain disorders.\nI am especially interested in questions that connect basic biology to clinical impact: how disease-associated cell states emerge, how cell-cell communication changes across aging and disease, and how these insights can guide more biologically grounded therapies.\nMy training spans statistical genetics, functional genomics, clinical research, ethics, mentorship, and teaching. I enjoy working across disciplines and communicating science clearly to both technical and general audiences."
   },
   {
     "objectID": "index.html#current-interests",
@@ -25,14 +81,14 @@
     "href": "index.html#research-themes",
     "title": "Christian A. Porras, Ph.D.",
     "section": "Research themes",
-    "text": "Research themes\nMy research program focuses on three connected themes:\n\nGenetic architecture and disease risk\nUnderstanding how human genetic variation contributes to psychiatric and neurodegenerative disease.\nCellular states and disease mechanisms\nUsing single-cell data to study microglia, macrophages, and cell-cell interaction networks in the human brain.\nTranslation and clinical relevance Connecting molecular findings to clinically meaningful mechanisms and potential therapeutic targets."
+    "text": "Research themes\nMy research program focuses on three connected themes:\n\nGenetic architecture and disease risk\nUnderstanding how human genetic variation contributes to psychiatric and neurodegenerative disease.\nCellular states and disease mechanisms\nUsing single-cell data to study microglia, macrophages, and cell-cell interaction networks in the human brain.\nTranslation and clinical relevance\nConnecting molecular findings to clinically meaningful mechanisms and potential therapeutic targets.\n\nMore about my research."
   },
   {
     "objectID": "index.html#recent-work",
     "href": "index.html#recent-work",
     "title": "Christian A. Porras, Ph.D.",
     "section": "Recent work",
-    "text": "Recent work\n\nPlasticity of human microglia and brain perivascular macrophages in aging and Alzheimer’s disease, Nature Genetics, 2026 (co-first author)\nA multi-regional single-cell transcriptomic atlas of Parkinson’s disease, Nature Genetics, 2026\n\nSee the CV for more publications."
+    "text": "Recent work\n\nPlasticity of human microglia and brain perivascular macrophages in aging and Alzheimer’s disease, Nature Genetics, 2026 (co-first author)\nA multi-regional single-cell transcriptomic atlas of Parkinson’s disease, Nature Genetics, 2026\n\nSee all publications."
   },
   {
     "objectID": "index.html#teaching",
@@ -46,14 +102,14 @@
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "I am an MD/PhD candidate interested in the molecular and cellular mechanisms underlying neuropsychiatric disease. My doctoral research integrates human genomic datasets, single-cell multi-omic sequencing, and computational modeling to identify mechanistic drivers of neuroimmune dysfunction in brain disorders.\nMy scientific training began in quantitative population genetics at the University of Chicago, where I developed spatial population genetic models and studied the distribution of deleterious rare alleles across geographic populations. I later expanded this work through pathway-based polygenic risk analyses and validation studies using biobank-scale datasets.\nDuring my PhD training at the Mount Sinai Center for Disease Neurogenomics, I shifted toward functional genomics in brain disease. I led projects using one of the largest single-cell transcriptomic cohorts of postmortem human prefrontal cortex to characterize microglial heterogeneity in aging and Alzheimer’s disease. That work, published in Nature Genetics in 2026, helped define disease-associated myeloid subtypes and neuroimmune cell-cell interaction patterns relevant to disease progression. My current work compares cell-cell communication across neuropsychiatric and neurodegenerative diseases as part of the PsychAD Consortium.\nIn the clinic, I provide cognitive behavioral therapy and longitudinal primary care, under supervision, at the East Harlem Health Outreach Partnership, Mount Sinai’s student-run free clinic. I also help build its research program.\nAlongside research, I have maintained sustained commitments to teaching, mentorship, ethics, and community-oriented clinical work. I have served in research leadership roles, taught across multiple settings, and supported trainee development through nonprofit and academic educational initiatives.\nBroadly, I am interested in how science, medicine, technology, and institutions shape human life."
+    "text": "I am a physician-scientist in training at the Icahn School of Medicine at Mount Sinai, where I completed my PhD in 2025 and expect my MD in 2028. I study the molecular and cellular mechanisms underlying neuropsychiatric disease. My research integrates human genomic datasets, single-cell multi-omic sequencing, and computational modeling to identify mechanistic drivers of neuroimmune dysfunction in brain disorders.\nMy scientific training began in quantitative population genetics at the University of Chicago, where I developed spatial population genetic models and studied the distribution of deleterious rare alleles across geographic populations. I later expanded this work through pathway-based polygenic risk analyses and validation studies using biobank-scale datasets.\nDuring my PhD training at the Mount Sinai Center for Disease Neurogenomics, I shifted toward functional genomics in brain disease. I led projects using one of the largest single-cell transcriptomic cohorts of postmortem human prefrontal cortex to characterize microglial heterogeneity in aging and Alzheimer’s disease. That work, published in Nature Genetics in 2026, helped define disease-associated myeloid subtypes and neuroimmune cell-cell interaction patterns relevant to disease progression. My current work compares cell-cell communication across neuropsychiatric and neurodegenerative diseases as part of the PsychAD Consortium.\nIn the clinic, I provide cognitive behavioral therapy and longitudinal primary care, under supervision, at the East Harlem Health Outreach Partnership, Mount Sinai’s student-run free clinic. I also help build its research program.\nAlongside research, I have maintained sustained commitments to teaching, mentorship, ethics, and community-oriented clinical work. I have served in research leadership roles, taught across multiple settings, and supported trainee development through nonprofit and academic educational initiatives."
   },
   {
     "objectID": "cv.html",
     "href": "cv.html",
     "title": "CV",
     "section": "",
-    "text": "Christian A. Porras, Ph.D. Icahn School of Medicine at Mount Sinai, Center for Disease Neurogenomics ORCID · Download full CV (PDF)"
+    "text": "Christian A. Porras, Ph.D.\nIcahn School of Medicine at Mount Sinai, Center for Disease Neurogenomics\nORCID · Download full CV (PDF)"
   },
   {
     "objectID": "cv.html#education",
@@ -74,7 +130,7 @@
     "href": "cv.html#selected-publications",
     "title": "CV",
     "section": "Selected publications",
-    "text": "Selected publications\n‡ Equal contribution (co-first authors).\n\nLee D‡, Vicari JM‡, Porras C‡, Spencer C‡, et al. Plasticity of human microglia and brain perivascular macrophages in aging and Alzheimer’s disease. Nature Genetics. 2026. doi\nClarence T, Masse NY, Porras C, et al. A multi-regional single-cell transcriptomic atlas of Parkinson’s disease. Nature Genetics. 2026. doi\nDeshpande R, Tomalin L, Hutson Y, et al., including Porras C. The CREiGS short course: A hybrid educational initiative for increasing research capacity in clinical genome science. BMC Medical Education. 2026. doi\nSteiner MC, Rice DP, Biddanda A, Ianni-Ravn MK, Porras C, Novembre J. Study design and the sampling of deleterious rare variants in biobank-scale datasets. PNAS. 2025. doi\nChoi SW, García-González J, Ruan Y, Wu HM, Porras C, Johnson J, Hoggart CJ, O’Reilly PF. PRSet: Pathway-based polygenic risk score analyses and software. PLOS Genetics. 2023. doi\n\n\nPsychAD Consortium\nI am a member of the PsychAD Consortium, a named author on these papers:\n\nLee D, Koutrouli M, Masse NY, et al., & PsychAD Consortium. Single-cell atlas of transcriptomic vulnerability across brain disorders. Nature. 2026. doi\nYang H, Clarence T, Scott MR, et al., & PsychAD Consortium. Lifespan single-cell transcriptomic atlas of the human prefrontal cortex. Nature. 2026. doi\nVenkatesh S, Kosoy R, Wu Z, et al., & PsychAD Consortium. Single-nucleus transcriptome-wide association study of human brain disorders. Nature. 2026. doi\n\nThe full list of publications, presentations, and manuscripts in progress is in the full CV (PDF)."
+    "text": "Selected publications\n‡ Equal contribution (co-first authors).\n\nLee D‡, Vicari JM‡, Porras C‡, Spencer C‡, et al. Plasticity of human microglia and brain perivascular macrophages in aging and Alzheimer’s disease. Nature Genetics. 2026. doi\nClarence T, Masse NY, Porras C, et al. A multi-regional single-cell transcriptomic atlas of Parkinson’s disease. Nature Genetics. 2026. doi\nDeshpande R, Tomalin L, Hutson Y, et al., including Porras C. The CREiGS short course: A hybrid educational initiative for increasing research capacity in clinical genome science. BMC Medical Education. 2026. doi\nSteiner MC, Rice DP, Biddanda A, Ianni-Ravn MK, Porras C, Novembre J. Study design and the sampling of deleterious rare variants in biobank-scale datasets. PNAS. 2025. doi\nChoi SW, García-González J, Ruan Y, Wu HM, Porras C, Johnson J, Hoggart CJ, O’Reilly PF. PRSet: Pathway-based polygenic risk score analyses and software. PLOS Genetics. 2023. doi\n\n\nPsychAD Consortium\nI am a member of the PsychAD Consortium, a named author on these papers:\n\nLee D, Koutrouli M, Masse NY, et al., & PsychAD Consortium. Single-cell atlas of transcriptomic vulnerability across brain disorders. Nature. 2026. doi\nYang H, Clarence T, Scott MR, et al., & PsychAD Consortium. Lifespan single-cell transcriptomic atlas of the human prefrontal cortex. Nature. 2026. doi\nVenkatesh S, Kosoy R, Wu Z, et al., & PsychAD Consortium. Single-nucleus transcriptome-wide association study of human brain disorders. Nature. 2026. doi\n\nAll published papers are on the Publications page. Presentations and manuscripts in progress are in the full CV (PDF)."
   },
   {
     "objectID": "cv.html#teaching",
@@ -119,13 +175,6 @@
     "text": "Professional links\n\nGitHub\nLinkedIn"
   },
   {
-    "objectID": "links.html#writing",
-    "href": "links.html#writing",
-    "title": "Links",
-    "section": "Writing",
-    "text": "Writing\n\nEssays and articles"
-  },
-  {
     "objectID": "links.html#contact",
     "href": "links.html#contact",
     "title": "Links",
@@ -133,24 +182,38 @@
     "text": "Contact\nchristian.porras@icahn.mssm.edu"
   },
   {
-    "objectID": "teaching.html",
-    "href": "teaching.html",
-    "title": "Teaching",
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
     "section": "",
-    "text": "Work in progress\nI am building an online teaching module for students in the Clinical Research Education in Genome Science (CREiGS) short course at the Icahn School of Medicine at Mount Sinai, where I am a teaching assistant. It accompanies the weekly TA sessions with interactive figures that run in the browser and optional R coding worksheets, on topics such as PCA, UMAP, and clustering.\nThe module is still being developed, so content may change.\nVisit the CREiGS TA Workshops\nFor more about the course, see our paper on CREiGS in BMC Medical Education (2026)."
+    "text": "I use human genetics and single-cell data to study how brain disorders develop, with a focus on immune cells and how cells signal to one another. I also do clinical research at a student-run free clinic. See Publications for the full list of papers."
   },
   {
-    "objectID": "teaching.html#creigs-ta-workshops",
-    "href": "teaching.html#creigs-ta-workshops",
-    "title": "Teaching",
-    "section": "",
-    "text": "Work in progress\nI am building an online teaching module for students in the Clinical Research Education in Genome Science (CREiGS) short course at the Icahn School of Medicine at Mount Sinai, where I am a teaching assistant. It accompanies the weekly TA sessions with interactive figures that run in the browser and optional R coding worksheets, on topics such as PCA, UMAP, and clustering.\nThe module is still being developed, so content may change.\nVisit the CREiGS TA Workshops\nFor more about the course, see our paper on CREiGS in BMC Medical Education (2026)."
+    "objectID": "research.html#microglia-and-macrophages-in-alzheimers-disease",
+    "href": "research.html#microglia-and-macrophages-in-alzheimers-disease",
+    "title": "Research",
+    "section": "Microglia and macrophages in Alzheimer’s disease",
+    "text": "Microglia and macrophages in Alzheimer’s disease\nMicroglia and perivascular macrophages are the brain’s resident immune cells, and they are central to Alzheimer’s disease. We profiled 832,505 of these cells from the prefrontal cortex of 1,607 donors and identified 13 distinct subtypes. One disease-associated microglial subtype, marked by high GPNMB expression, expands as Alzheimer’s pathology increases and is enriched for genetic risk for the disease. Experiments in human and mouse models indicate that its protective effects depend on the gene TREM2.\nMy role: co-first author.\nPaper: Plasticity of human microglia and brain perivascular macrophages in aging and Alzheimer’s disease, Nature Genetics, 2026."
   },
   {
-    "objectID": "teaching.html#courses",
-    "href": "teaching.html#courses",
-    "title": "Teaching",
-    "section": "Courses",
-    "text": "Courses\nMy other teaching is listed on my CV."
+    "objectID": "research.html#cell-cell-communication-across-brain-disorders",
+    "href": "research.html#cell-cell-communication-across-brain-disorders",
+    "title": "Research",
+    "section": "Cell-cell communication across brain disorders",
+    "text": "Cell-cell communication across brain disorders\nBrain cells constantly signal to one another, and disease can disrupt those signals. My current work compares cell-cell communication across neuropsychiatric and neurodegenerative diseases to find which changes are shared and which are specific to one disorder. It is part of the PsychAD Consortium, a large single-cell study of the human prefrontal cortex.\nI am also a co-author of an atlas of Parkinson’s disease covering five brain regions, 97 donors, and more than 2 million nuclei. It found that microglia shift between states as the disease progresses and that their communication with neurons changes.\nMy role: first author of the cell-cell communication study (manuscript in preparation), for which I develop the computational pipelines; co-author of the Parkinson’s atlas.\nPaper: A multi-regional single-cell transcriptomic atlas of Parkinson’s disease, Nature Genetics, 2026."
+  },
+  {
+    "objectID": "research.html#rare-variants-and-polygenic-risk",
+    "href": "research.html#rare-variants-and-polygenic-risk",
+    "title": "Research",
+    "section": "Rare variants and polygenic risk",
+    "text": "Rare variants and polygenic risk\nWho is included in a genetic study affects what it can find. As an undergraduate in John Novembre’s lab at the University of Chicago, I developed spatial simulations of how rare, harmful variants spread and are detected. That work contributed to a study showing that geographically broad samples discover more of these variants, but at lower average frequency, than narrow ones.\nAt Mount Sinai, I contributed to PRSet, a method and software tool that calculates genetic risk separately for individual biological pathways instead of as a single genome-wide score.\nMy role: co-author of both papers.\nPapers:\n\nStudy design and the sampling of deleterious rare variants in biobank-scale datasets, PNAS, 2025.\nPRSet: Pathway-based polygenic risk score analyses and software, PLOS Genetics, 2023."
+  },
+  {
+    "objectID": "research.html#research-in-a-student-run-free-clinic",
+    "href": "research.html#research-in-a-student-run-free-clinic",
+    "title": "Research",
+    "section": "Research in a student-run free clinic",
+    "text": "Research in a student-run free clinic\nThe East Harlem Health Outreach Partnership (EHHOP) is Mount Sinai’s student-run free clinic. I designed the architecture and protocol for EHHOP CHARTS, an IRB-approved research database of deidentified clinic records. I also designed a longitudinal study comparing outcomes of telepsychiatry and in-person care, now under review.\nMy role: Co-Investigator and Lead Architect of EHHOP CHARTS (2025–present); inaugural Chief Research Chair (2025–2026), overseeing a student research team that grew to more than 50 members."
   }
 ]

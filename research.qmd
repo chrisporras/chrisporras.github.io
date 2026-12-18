@@ -1,0 +1,42 @@
+---
+title: "Research"
+---
+
+I use human genetics and single-cell data to study how brain disorders develop, with a focus on immune cells and how cells signal to one another. I also do clinical research at a student-run free clinic. See [Publications](publications.qmd) for the full list of papers.
+
+## Microglia and macrophages in Alzheimer's disease
+
+Microglia and perivascular macrophages are the brain's resident immune cells, and they are central to Alzheimer's disease. We profiled 832,505 of these cells from the prefrontal cortex of 1,607 donors and identified 13 distinct subtypes. One disease-associated microglial subtype, marked by high *GPNMB* expression, expands as Alzheimer's pathology increases and is enriched for genetic risk for the disease. Experiments in human and mouse models indicate that its protective effects depend on the gene *TREM2*.
+
+**My role:** co-first author.
+
+**Paper:** [Plasticity of human microglia and brain perivascular macrophages in aging and Alzheimer's disease](https://doi.org/10.1038/s41588-026-02716-6), *Nature Genetics*, 2026.
+
+## Cell-cell communication across brain disorders
+
+Brain cells constantly signal to one another, and disease can disrupt those signals. My current work compares cell-cell communication across neuropsychiatric and neurodegenerative diseases to find which changes are shared and which are specific to one disorder. It is part of the PsychAD Consortium, a large single-cell study of the human prefrontal cortex.
+
+I am also a co-author of an atlas of Parkinson's disease covering five brain regions, 97 donors, and more than 2 million nuclei. It found that microglia shift between states as the disease progresses and that their communication with neurons changes.
+
+**My role:** first author of the cell-cell communication study (manuscript in preparation), for which I develop the computational pipelines; co-author of the Parkinson's atlas.
+
+**Paper:** [A multi-regional single-cell transcriptomic atlas of Parkinson's disease](https://doi.org/10.1038/s41588-026-02834-1), *Nature Genetics*, 2026.
+
+## Rare variants and polygenic risk
+
+Who is included in a genetic study affects what it can find. As an undergraduate in John Novembre's lab at the University of Chicago, I developed spatial simulations of how rare, harmful variants spread and are detected. That work contributed to a study showing that geographically broad samples discover more of these variants, but at lower average frequency, than narrow ones.
+
+At Mount Sinai, I contributed to PRSet, a method and software tool that calculates genetic risk separately for individual biological pathways instead of as a single genome-wide score.
+
+**My role:** co-author of both papers.
+
+**Papers:**
+
+- [Study design and the sampling of deleterious rare variants in biobank-scale datasets](https://doi.org/10.1073/pnas.2425196122), *PNAS*, 2025.
+- [PRSet: Pathway-based polygenic risk score analyses and software](https://doi.org/10.1371/journal.pgen.1010624), *PLOS Genetics*, 2023.
+
+## Research in a student-run free clinic
+
+The East Harlem Health Outreach Partnership (EHHOP) is Mount Sinai's student-run free clinic. I designed the architecture and protocol for EHHOP CHARTS, an IRB-approved research database of deidentified clinic records. I also designed a longitudinal study comparing outcomes of telepsychiatry and in-person care, now under review.
+
+**My role:** Co-Investigator and Lead Architect of EHHOP CHARTS (2025–present); inaugural Chief Research Chair (2025–2026), overseeing a student research team that grew to more than 50 members.

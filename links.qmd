@@ -5,17 +5,13 @@ title: "Links"
 ## Academic profiles
 
 - [ORCID](https://orcid.org/0000-0002-2621-6753)
-- [Google Scholar](https://scholar.google.com/citations?user=cporras)
+- [Google Scholar](https://scholar.google.com/citations?user=JBMnn6EAAAAJ)
 - [PubMed author page](https://pubmed.ncbi.nlm.nih.gov/?term=Christian+Porras)
 
 ## Professional links
 
 - [GitHub](https://github.com/chrisporras)
 - [LinkedIn](https://www.linkedin.com/in/cporras)
-
-## Writing
-
-- [Essays and articles](writing.qmd)
 
 ## Contact
 

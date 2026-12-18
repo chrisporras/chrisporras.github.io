@@ -2,8 +2,8 @@
 title: "CV"
 ---
 
-**Christian A. Porras, Ph.D.**
-Icahn School of Medicine at Mount Sinai, Center for Disease Neurogenomics
+**Christian A. Porras, Ph.D.**\
+Icahn School of Medicine at Mount Sinai, Center for Disease Neurogenomics\
 [ORCID](https://orcid.org/0000-0002-2621-6753) · [Download full CV (PDF)](christianporras_cv.pdf)
 
 ## Education
@@ -40,7 +40,7 @@ I am a member of the PsychAD Consortium, a named author on these papers:
 - Yang H, Clarence T, Scott MR, et al., & PsychAD Consortium. *Lifespan single-cell transcriptomic atlas of the human prefrontal cortex.* Nature. 2026. [doi](https://doi.org/10.1038/s41586-026-10271-7)
 - Venkatesh S, Kosoy R, Wu Z, et al., & PsychAD Consortium. *Single-nucleus transcriptome-wide association study of human brain disorders.* Nature. 2026. [doi](https://doi.org/10.1038/s41586-026-10836-6)
 
-The full list of publications, presentations, and manuscripts in progress is in the [full CV (PDF)](christianporras_cv.pdf).
+All published papers are on the [Publications](publications.qmd) page. Presentations and manuscripts in progress are in the [full CV (PDF)](christianporras_cv.pdf).
 
 ## Teaching
 

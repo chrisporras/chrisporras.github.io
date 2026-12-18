@@ -1,27 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://christianporras.com/writing.html</loc>
-    <lastmod>2026-07-26T15:33:14.824Z</lastmod>
+    <loc>https://christianporras.com/teaching.html</loc>
+    <lastmod>2026-12-18T22:18:44.799Z</lastmod>
+  </url>
+  <url>
+    <loc>https://christianporras.com/publications.html</loc>
+    <lastmod>2026-12-18T22:58:28.025Z</lastmod>
   </url>
   <url>
     <loc>https://christianporras.com/index.html</loc>
-    <lastmod>2026-12-18T22:18:44.799Z</lastmod>
+    <lastmod>2026-12-18T22:58:28.012Z</lastmod>
   </url>
   <url>
     <loc>https://christianporras.com/about.html</loc>
-    <lastmod>2026-12-18T22:18:44.799Z</lastmod>
+    <lastmod>2026-12-18T22:58:28.013Z</lastmod>
   </url>
   <url>
     <loc>https://christianporras.com/cv.html</loc>
-    <lastmod>2026-12-18T22:18:44.799Z</lastmod>
+    <lastmod>2026-12-18T22:58:28.013Z</lastmod>
   </url>
   <url>
     <loc>https://christianporras.com/links.html</loc>
-    <lastmod>2026-07-26T15:33:10.552Z</lastmod>
+    <lastmod>2026-12-18T22:58:28.012Z</lastmod>
   </url>
   <url>
-    <loc>https://christianporras.com/teaching.html</loc>
-    <lastmod>2026-12-18T22:18:44.799Z</lastmod>
+    <loc>https://christianporras.com/research.html</loc>
+    <lastmod>2026-12-18T22:58:28.031Z</lastmod>
   </url>
 </urlset>

@@ -6,6 +6,7 @@ project:
     - "posts/"
     - "!NOTES.md"
     - "!cv-full.qmd"
+    - "!writing.qmd"  # hidden until the first post; also re-add to the navbar
 
 website:
   title: "Christian A. Porras, Ph.D."
@@ -18,14 +19,16 @@ website:
         text: Home
       - href: about.qmd
         text: About
-      - href: cv.qmd
-        text: CV
+      - href: research.qmd
+        text: Research
+      - href: publications.qmd
+        text: Publications
       - href: teaching.qmd
         text: Teaching
+      - href: cv.qmd
+        text: CV
       - href: links.qmd
         text: Links
-      - href: writing.qmd
-        text: Writing
     right:
       - icon: github
         href: https://github.com/chrisporras

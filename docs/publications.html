@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Writing – Christian A. Porras, Ph.D.</title>
+<title>Publications – Christian A. Porras, Ph.D.</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -30,8 +30,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<script src="site_libs/quarto-listing/list.min.js"></script>
-<script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
@@ -69,65 +67,7 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
-<script>
 
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-listing .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
-
-    const options = {
-      valueNames: ['listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
-      
-      searchColumns: ["listing-categories"],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-listing'] = new List('listing-listing', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
-  </script>
-
-  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
-
-<script type="text/javascript">
-const typesetMath = (el) => {
-  if (window.MathJax) {
-    // MathJax Typeset
-    window.MathJax.typeset([el]);
-  } else if (window.katex) {
-    // KaTeX Render
-    var mathElements = el.getElementsByClassName("math");
-    var macros = [];
-    for (var i = 0; i < mathElements.length; i++) {
-      var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN") {
-        window.katex.render(texText.data, mathElements[i], {
-          displayMode: mathElements[i].classList.contains('display'),
-          throwOnError: false,
-          macros: macros,
-          fleqn: false
-        });
-      }
-    }
-  }
-}
-window.Quarto = {
-  typesetMath
-};
-</script>
 
 <link rel="stylesheet" href="styles.css">
 </head>
@@ -158,20 +98,24 @@ window.Quarto = {
 <span class="menu-text">About</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./cv.html"> 
-<span class="menu-text">CV</span></a>
+    <a class="nav-link" href="./research.html"> 
+<span class="menu-text">Research</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./publications.html" aria-current="page"> 
+<span class="menu-text">Publications</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./teaching.html"> 
 <span class="menu-text">Teaching</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./links.html"> 
-<span class="menu-text">Links</span></a>
+    <a class="nav-link" href="./cv.html"> 
+<span class="menu-text">CV</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link active" href="./writing.html" aria-current="page"> 
-<span class="menu-text">Writing</span></a>
+    <a class="nav-link" href="./links.html"> 
+<span class="menu-text">Links</span></a>
   </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
@@ -193,23 +137,33 @@ window.Quarto = {
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(0)</span></div></div></div>
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#co-first-author" id="toc-co-first-author" class="nav-link active" data-scroll-target="#co-first-author">Co-first author</a></li>
+  <li><a href="#co-author" id="toc-co-author" class="nav-link" data-scroll-target="#co-author">Co-author</a></li>
+  <li><a href="#psychad-consortium" id="toc-psychad-consortium" class="nav-link" data-scroll-target="#psychad-consortium">PsychAD Consortium</a></li>
+  <li><a href="#preprints" id="toc-preprints" class="nav-link" data-scroll-target="#preprints">Preprints</a></li>
+  <li><a href="#dissertation" id="toc-dissertation" class="nav-link" data-scroll-target="#dissertation">Dissertation</a></li>
+  </ul>
+</nav>
+    </div>
 <!-- main -->
-<main class="content column-page-left" id="quarto-document-content">
+<main class="content" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Writing</h1>
+<h1 class="title">Publications</h1>
 </div>
 
 
 
-<div class="quarto-title-meta column-page-left">
+<div class="quarto-title-meta">
 
     
   
@@ -221,16 +175,55 @@ window.Quarto = {
 </header>
 
 
+<p>Also on <a href="https://scholar.google.com/citations?user=JBMnn6EAAAAJ">Google Scholar</a> and <a href="https://pubmed.ncbi.nlm.nih.gov/?term=Christian+Porras">PubMed</a>. Manuscripts under review and in preparation are listed in the <a href="christianporras_cv.pdf">full CV (PDF)</a>.</p>
+<section id="co-first-author" class="level2">
+<h2 class="anchored" data-anchor-id="co-first-author">Co-first author</h2>
+<p>‡ Equal contribution.</p>
+<ul>
+<li>Lee, D.‡, Vicari, J. M.‡, <strong>Porras, C.</strong>‡, Spencer, C.‡, Pjanic, M., Wang, X., Kinrot, S., Weiler, P., Kosoy, R., Bendl, J., N. M., P., Psychogyiou, K., Malakates, P., Hennigan, E., Monteiro Fortes, J., Zheng, S., Therrien, K., Mathur, D., Kleopoulos, S. P., Shao, Z., Argyriou, S., Alvia, M., Casey, C., Hong, A., Beaumont, K. G., Sebra, R., Kellner, C. P., Bennett, D. A., Yuan, G.-C., Voloudakis, G., Theis, F. J., Haroutunian, V., Hoffman, G. E., Fullard, J. F., &amp; Roussos, P. (2026). Plasticity of human microglia and brain perivascular macrophages in aging and Alzheimer’s disease. <em>Nature Genetics, 58</em>(9), 2152–2163. <a href="https://doi.org/10.1038/s41588-026-02716-6">DOI</a> · <a href="https://doi.org/10.1101/2023.10.25.23297558">Preprint</a></li>
+</ul>
+</section>
+<section id="co-author" class="level2">
+<h2 class="anchored" data-anchor-id="co-author">Co-author</h2>
+<ul>
+<li><p>Clarence, T., Masse, N. Y., <strong>Porras, C.</strong>, Cao, X., N. M., P., Tsetsos, F., Berretta, S., Haroutunian, V., Vontell, R., Vance, J. M., Davis, D. A., Scott, W. K., Hoffman, G., Fullard, J. F., Lee, D., Bendl, J., &amp; Roussos, P. (2026). A multi-regional single-cell transcriptomic atlas of Parkinson’s disease. <em>Nature Genetics</em>. Advance online publication. <a href="https://doi.org/10.1038/s41588-026-02834-1">DOI</a></p></li>
+<li><p>Deshpande, R., Tomalin, L., Hutson, Y., Enders, F., Golbeck, A. L., Heyliger, S., Lawrence, S., Zhong, X., <strong>Porras, C.</strong>, Ozbek, U., &amp; Benn, E. K. T. (2026). The CREiGS short course: A hybrid educational initiative for increasing research capacity in clinical genome science. <em>BMC Medical Education</em>. Advance online publication. <a href="https://doi.org/10.1186/s12909-026-10981-6">DOI</a></p></li>
+<li><p>Blanc, J., Steiner, M. C., Blake, L. E., Gibbons, E., Ianni-Ravn, M. K., Morgan, R. C., Parkinson, S., <strong>Porras, C.</strong>, &amp; Zhong, E. (2025). Ten simple rules for success as a trainee-led outreach organization in computational biology education. <em>PLOS Computational Biology, 21</em>(7), e1013281. <a href="https://doi.org/10.1371/journal.pcbi.1013281">DOI</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12250629/">PMC</a></p></li>
+<li><p>Steiner, M. C., Rice, D. P., Biddanda, A., Ianni-Ravn, M. K., <strong>Porras, C.</strong>, &amp; Novembre, J. (2025). Study design and the sampling of deleterious rare variants in biobank-scale datasets. <em>Proceedings of the National Academy of Sciences, 122</em>(23), e2425196122. <a href="https://doi.org/10.1073/pnas.2425196122">DOI</a> · <a href="https://doi.org/10.1101/2024.12.02.626424">Preprint</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12167998/">PMC</a></p></li>
+<li><p>Vasan, V., Dullea, J. T., Devarajan, A., Vasa, D., Ali, M., Nichols, N., Henson, P., <strong>Porras, C.</strong>, Lopez, C., Luna, D., Liou, L., Iloreta, A. M., Govindaraj, S., Bederson, J., &amp; Shrivastava, R. K. (2023). Predictors of prolonged length of stay after pituitary adenoma resection: A large cohort analysis using the National Inpatient Sample (2016–2019). <em>American Journal of Rhinology &amp; Allergy, 37</em>(6), 758–765. <a href="https://doi.org/10.1177/19458924231193527">DOI</a></p></li>
+<li><p>Dullea, J. T., Vasan, V., Devarajan, A., Ali, M., Nichols, N., Chaluts, D., Henson, P., <strong>Porras, C.</strong>, Lopez, C., Luna, D., Liou, L., Bederson, J., &amp; Shrivastava, R. K. (2023). Utilization of palliative care services among patients with malignant brain tumors: An analysis of the National Inpatient Sample (2016–2019). <em>Neurosurgery, 93</em>(2), 419–426. <a href="https://doi.org/10.1227/neu.0000000000002428">DOI</a></p></li>
+<li><p>Choi, S. W., García-González, J., Ruan, Y., Wu, H. M., <strong>Porras, C.</strong>, Johnson, J., Hoggart, C. J., &amp; O’Reilly, P. F. (2023). PRSet: Pathway-based polygenic risk score analyses and software. <em>PLOS Genetics, 19</em>(2), e1010624. <a href="https://doi.org/10.1371/journal.pgen.1010624">DOI</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9937466/">PMC</a></p></li>
+</ul>
+</section>
+<section id="psychad-consortium" class="level2">
+<h2 class="anchored" data-anchor-id="psychad-consortium">PsychAD Consortium</h2>
+<p>I contributed to these papers as a member of the PsychAD Consortium, which is a named author on each.</p>
+<ul>
+<li><p>Lee, D., Koutrouli, M., Masse, N. Y., et al., &amp; PsychAD Consortium. (2026). Single-cell atlas of transcriptomic vulnerability across brain disorders. <em>Nature, 657</em>(8133), 988–1002. <a href="https://doi.org/10.1038/s41586-025-09573-z">DOI</a> · <a href="https://doi.org/10.1101/2024.10.31.24316513">Preprint</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13600946/">PMC</a></p></li>
+<li><p>Yang, H., Clarence, T., Scott, M. R., et al., &amp; PsychAD Consortium. (2026). Lifespan single-cell transcriptomic atlas of the human prefrontal cortex. <em>Nature, 657</em>(8133), 1003–1015. <a href="https://doi.org/10.1038/s41586-026-10271-7">DOI</a> · <a href="https://doi.org/10.1101/2024.11.06.24316592">Preprint</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13600939/">PMC</a></p></li>
+<li><p>Venkatesh, S., Kosoy, R., Wu, Z., et al., &amp; PsychAD Consortium. (2026). Single-nucleus transcriptome-wide association study of human brain disorders. <em>Nature, 657</em>(8133), 1016–1026. <a href="https://doi.org/10.1038/s41586-026-10836-6">DOI</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13600940/">PMC</a></p></li>
+<li><p>He, C., Li, A. Z., Hanthanan Arachchilage, K., et al., &amp; PsychAD Consortium. (2026). AI-based characterization of Alzheimer’s disease phenotypes from population-scale single-cell data. <em>Nature Medicine, 32</em>(10), 3682–3694. <a href="https://doi.org/10.1038/s41591-025-04128-1">DOI</a> · <a href="https://doi.org/10.1101/2024.11.01.24316586">Preprint</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13668683/">PMC</a></p></li>
+<li><p>Zeng, B., Yang, H., N. M., P., et al., &amp; PsychAD Consortium. (2026). Single-nucleus atlas of cell-type specific genetic regulation in the human brain. <em>Nature Genetics, 58</em>(10), 2525–2534. <a href="https://doi.org/10.1038/s41588-026-02733-5">DOI</a> · <a href="https://doi.org/10.21203/rs.3.rs-5368620/v1">Preprint</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13649572/">PMC</a></p></li>
+<li><p>Chandrashekar, P. B., Alatkar, S. A., Cohen Kalafut, N., et al., &amp; PsychAD Consortium. (2026). Personalized single-cell transcriptomics reveals molecular diversity in Alzheimer’s disease. <em>Nature Communications, 17</em>(1), 9596. <a href="https://doi.org/10.1038/s41467-026-72310-1">DOI</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13601579/">PMC</a></p></li>
+<li><p>Fullard, J. F., N. M., P., Lee, D., et al., &amp; PsychAD Consortium. (2025). Population-scale cross-disorder atlas of the human prefrontal cortex at single-cell resolution. <em>Scientific Data, 12</em>(1), 954. <a href="https://doi.org/10.1038/s41597-025-04687-5">DOI</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12144096/">PMC</a></p></li>
+</ul>
+</section>
+<section id="preprints" class="level2">
+<h2 class="anchored" data-anchor-id="preprints">Preprints</h2>
+<ul>
+<li>Vasan, V., Dullea, J. T., Devarajan, A., Nichols, N., Ali, M., Chaluts, D., Henson, P., <strong>Porras, C.</strong>, Lopez, C., Luna, D., Liou, L., Bederson, J., &amp; Shrivastava, R. K. (2022). Patterns in the development of postoperative diabetes insipidus after pituitary adenoma resection: A 2016–2019 national analysis. <em>Research Square</em>. <a href="https://doi.org/10.21203/rs.3.rs-2097305/v1">DOI</a></li>
+</ul>
+</section>
+<section id="dissertation" class="level2">
+<h2 class="anchored" data-anchor-id="dissertation">Dissertation</h2>
+<ul>
+<li><strong>Porras, C. A.</strong> (2025). <em>Multi-omic characterization of neuroimmune cell taxonomy and communication across multiple neurodegenerative and neuropsychiatric disorders</em> [Doctoral dissertation, Icahn School of Medicine at Mount Sinai]. <a href="https://www.proquest.com/docview/3256615351">ProQuest</a></li>
+</ul>
 
 
+</section>
 
-
-<div class="quarto-listing quarto-listing-container-default" id="listing-listing">
-<div class="list quarto-listing-default">
-
-</div>
-<div class="listing-no-matching d-none">No matching items</div>
-</div></main> <!-- /main -->
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
